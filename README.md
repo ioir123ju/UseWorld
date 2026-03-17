@@ -1,7 +1,7 @@
 # UseWorld 🌏
 
 本项目是基于 [OSWorld](https://github.com/xlang-ai/OSWorld) 整理的集成环境，旨在简化多模态智能体在桌面环境中的评估与测试。
-创建了新的任务和评估流程，可以评估MCP+GUI能力，可以添加mcp。
+创建了新的任务和评估流程，可以评估MCP+GUI能力，可以添加mcp。任务只完成了evaluation_examples/examples/mcp_finance和evaluation_examples/examples/mcp_hr
 
 ---
 
