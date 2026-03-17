@@ -1,0 +1,45 @@
+{
+  "id": "personal_video_notes",
+  "snapshot": "chrome",
+  "instruction": "我下载了个没字幕的英文编程教程。你帮我用 Whisper 把它转成带时间戳的字幕。然后每隔 5 分钟截一张视频的图，把对应的文字和截图合并成一份图文笔记文档给我。",
+  "source": "mcp_demo",
+  "config": [
+    {
+      "type": "upload_file",
+      "parameters": {
+        "files": [
+          {
+            "local_path": "mcp_server/loader.py",
+            "path": "/home/user/OSWorld/mcp_server/loader.py"
+          },
+          {
+            "local_path": "mcp_server/servers/bash_server.py",
+            "path": "/home/user/OSWorld/mcp_server/servers/bash_server.py"
+          },
+          {
+            "local_path": "mcp_server/servers/edit_server.py",
+            "path": "/home/user/OSWorld/mcp_server/servers/edit_server.py"
+          },
+          {
+            "local_path": "mcp_server/registry.json",
+            "path": "/home/user/OSWorld/mcp_server/registry.json"
+          }
+        ]
+      }
+    }
+  ],
+  "trajectory": "trajectories/personal_video_notes",
+  "related_apps": [
+    "chrome"
+  ],
+  "evaluator": {
+    "func": "",
+    "result": {},
+    "expected": [],
+    "options": {},
+    "postconfig": []
+  },
+  "proxy": false,
+  "fixed_ip": false,
+  "possibility_of_env_change": "low"
+}

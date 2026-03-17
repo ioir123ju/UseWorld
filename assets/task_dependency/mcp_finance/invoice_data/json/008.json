@@ -1,0 +1,54 @@
+{
+    "buyer": {
+        "address": "7959 Downs Course Suite 235 North Ashley, FM 02959",
+        "company": "Morris, Johnson and Pratt",
+        "country": "Brazil",
+        "email": null,
+        "name": "Raymond Roberts",
+        "phone": [],
+        "vat_no": null
+    },
+    "invoice": {
+        "currency_code": "BWP",
+        "date": "02.01.2018",
+        "due_date": null,
+        "notes": null,
+        "number": "Kvs23228002998"
+    },
+    "payment": {
+        "account_number": null,
+        "bank_name": null,
+        "discount_amount": 30.34,
+        "discount_percentage": 13.01,
+        "due": 148.66,
+        "due_date": null,
+        "sub_total": 73.52,
+        "total": 863.46,
+        "total_tax": null
+    },
+    "products": [
+        {
+            "description": "transform bleeding-edge info-mediaries",
+            "discount_percentage": null,
+            "hours": null,
+            "quantity": 2.66,
+            "total_price": 121.74,
+            "unit_price": 18.63,
+            "vat_amount": null
+        }
+    ],
+    "seller": {
+        "address": "425 Jones Squares Apt. 409 Port Michellefort, DE 37653",
+        "company": "Rosales, Campbell and Garrett",
+        "country": null,
+        "email": null,
+        "name": null,
+        "phone": [],
+        "vat_no": "Kk94849764779",
+        "website": null
+    },
+    "supplier": {
+        "address": null,
+        "name": null
+    }
+}

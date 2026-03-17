@@ -1,0 +1,7 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="800" height="600">
+  <rect width="100%" height="100%" fill="#f9f2ff"/>
+  <rect x="40" y="40" width="720" height="520" rx="30" ry="30" fill="#ffffff" stroke="#d4b3ff" stroke-width="4"/>
+  <text x="400" y="200" text-anchor="middle" font-family="Arial" font-size="48" fill="#6a1b9a">Happy Birthday!</text>
+  <text x="400" y="300" text-anchor="middle" font-family="Arial" font-size="32" fill="#333333">{{NAME}}</text>
+  <text x="400" y="380" text-anchor="middle" font-family="Arial" font-size="22" fill="#666666">Wishing you a wonderful day!</text>
+</svg>

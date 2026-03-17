@@ -1,0 +1,72 @@
+{
+    "buyer": {
+        "address": "449 Morgan Estate South Danielleview, UT 42561",
+        "company": "Jensen Ltd",
+        "country": "Nigeria",
+        "email": null,
+        "name": "Lawrence White",
+        "phone": [],
+        "vat_no": null
+    },
+    "invoice": {
+        "currency_code": "INR",
+        "date": "10.08.2020",
+        "due_date": null,
+        "notes": null,
+        "number": "LdJ09985340348"
+    },
+    "payment": {
+        "account_number": null,
+        "bank_name": null,
+        "discount_amount": 11.75,
+        "discount_percentage": 19.09,
+        "due": 141.12,
+        "due_date": null,
+        "sub_total": 60.23,
+        "total": 649.41,
+        "total_tax": null
+    },
+    "products": [
+        {
+            "description": "deploy proactive communities",
+            "discount_percentage": null,
+            "hours": null,
+            "quantity": 9.92,
+            "total_price": 968.05,
+            "unit_price": 89.65,
+            "vat_amount": null
+        },
+        {
+            "description": "whiteboard end-to-end e-commerce",
+            "discount_percentage": null,
+            "hours": null,
+            "quantity": 3.3,
+            "total_price": 952.86,
+            "unit_price": 95.07,
+            "vat_amount": null
+        },
+        {
+            "description": "engineer dot-com partnerships",
+            "discount_percentage": null,
+            "hours": null,
+            "quantity": 7.95,
+            "total_price": 21.83,
+            "unit_price": 56.93,
+            "vat_amount": null
+        }
+    ],
+    "seller": {
+        "address": "26544 Jackson Curve Apt. 892 South Jessicashire, PW 25254",
+        "company": "Cox, Adams and Rojas",
+        "country": null,
+        "email": null,
+        "name": null,
+        "phone": [],
+        "vat_no": "Oa91011166244",
+        "website": null
+    },
+    "supplier": {
+        "address": null,
+        "name": null
+    }
+}

@@ -1,0 +1,81 @@
+{
+    "buyer": {
+        "address": "85132 Guerrero Avenue Lake Kelly, LA 02395",
+        "company": "Rodriguez, Garner and Ochoa",
+        "country": "Barbados",
+        "email": null,
+        "name": "James Wall",
+        "phone": [],
+        "vat_no": null
+    },
+    "invoice": {
+        "currency_code": "KYD",
+        "date": "20.03.1992",
+        "due_date": null,
+        "notes": null,
+        "number": "yCi34375503671"
+    },
+    "payment": {
+        "account_number": null,
+        "bank_name": null,
+        "discount_amount": 18.54,
+        "discount_percentage": 6.02,
+        "due": 131.65,
+        "due_date": null,
+        "sub_total": 46.2,
+        "total": 274.16,
+        "total_tax": null
+    },
+    "products": [
+        {
+            "description": "deliver visionary communities",
+            "discount_percentage": null,
+            "hours": null,
+            "quantity": 8.42,
+            "total_price": 706.6,
+            "unit_price": 54.31,
+            "vat_amount": null
+        },
+        {
+            "description": "implement 24/365 ROI",
+            "discount_percentage": null,
+            "hours": null,
+            "quantity": 4.04,
+            "total_price": 559.35,
+            "unit_price": 82.01,
+            "vat_amount": null
+        },
+        {
+            "description": "re-contextualize viral convergence",
+            "discount_percentage": null,
+            "hours": null,
+            "quantity": 9.92,
+            "total_price": 763.64,
+            "unit_price": 98.65,
+            "vat_amount": null
+        },
+        {
+            "description": "enhance strategic niches",
+            "discount_percentage": null,
+            "hours": null,
+            "quantity": 3.66,
+            "total_price": 32.04,
+            "unit_price": 46.57,
+            "vat_amount": null
+        }
+    ],
+    "seller": {
+        "address": "8655 Hogan Lakes Apt. 444 Donnaport, CT 88752",
+        "company": "Warner-Galloway",
+        "country": null,
+        "email": null,
+        "name": null,
+        "phone": [],
+        "vat_no": "qM24275833780",
+        "website": null
+    },
+    "supplier": {
+        "address": null,
+        "name": null
+    }
+}

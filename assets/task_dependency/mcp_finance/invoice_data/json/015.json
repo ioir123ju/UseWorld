@@ -1,0 +1,81 @@
+{
+    "buyer": {
+        "address": "78854 Johnson Radial Diazside, WI 03984",
+        "company": "Lawson-Monroe",
+        "country": "Papua New Guinea",
+        "email": null,
+        "name": "Gregory Hatfield",
+        "phone": [],
+        "vat_no": null
+    },
+    "invoice": {
+        "currency_code": "SCR",
+        "date": "04.03.2010",
+        "due_date": null,
+        "notes": null,
+        "number": "iWh89047925109"
+    },
+    "payment": {
+        "account_number": null,
+        "bank_name": null,
+        "discount_amount": 31.55,
+        "discount_percentage": 9.79,
+        "due": 141.09,
+        "due_date": null,
+        "sub_total": 185.25,
+        "total": 595.22,
+        "total_tax": null
+    },
+    "products": [
+        {
+            "description": "facilitate out-of-the-box markets",
+            "discount_percentage": null,
+            "hours": null,
+            "quantity": 3.23,
+            "total_price": 195.66,
+            "unit_price": 81.62,
+            "vat_amount": null
+        },
+        {
+            "description": "strategize next-generation models",
+            "discount_percentage": null,
+            "hours": null,
+            "quantity": 7.65,
+            "total_price": 766.5,
+            "unit_price": 73.3,
+            "vat_amount": null
+        },
+        {
+            "description": "reinvent dynamic vortals",
+            "discount_percentage": null,
+            "hours": null,
+            "quantity": 1.09,
+            "total_price": 639.1,
+            "unit_price": 50.2,
+            "vat_amount": null
+        },
+        {
+            "description": "synthesize scalable solutions",
+            "discount_percentage": null,
+            "hours": null,
+            "quantity": 7.73,
+            "total_price": 556.22,
+            "unit_price": 19.03,
+            "vat_amount": null
+        }
+    ],
+    "seller": {
+        "address": "045 Vanessa Neck Suite 896 Mccallbury, ID 13852",
+        "company": "Vazquez PLC",
+        "country": null,
+        "email": null,
+        "name": null,
+        "phone": [],
+        "vat_no": "eo14211133558",
+        "website": null
+    },
+    "supplier": {
+        "address": null,
+        "name": null
+    }
+}

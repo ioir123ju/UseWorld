@@ -1,0 +1,45 @@
+{
+  "id": "cc_cover_ab",
+  "snapshot": "chrome",
+  "instruction": "我要给这个视频做封面 A/B 测试。你帮我截一张精彩的图，然后用三种不同的字体和颜色加上标题，生成 3 张备选封面给我。",
+  "source": "mcp_demo",
+  "config": [
+    {
+      "type": "upload_file",
+      "parameters": {
+        "files": [
+          {
+            "local_path": "mcp_server/loader.py",
+            "path": "/home/user/OSWorld/mcp_server/loader.py"
+          },
+          {
+            "local_path": "mcp_server/servers/bash_server.py",
+            "path": "/home/user/OSWorld/mcp_server/servers/bash_server.py"
+          },
+          {
+            "local_path": "mcp_server/servers/edit_server.py",
+            "path": "/home/user/OSWorld/mcp_server/servers/edit_server.py"
+          },
+          {
+            "local_path": "mcp_server/registry.json",
+            "path": "/home/user/OSWorld/mcp_server/registry.json"
+          }
+        ]
+      }
+    }
+  ],
+  "trajectory": "trajectories/cc_cover_ab",
+  "related_apps": [
+    "chrome"
+  ],
+  "evaluator": {
+    "func": "",
+    "result": {},
+    "expected": [],
+    "options": {},
+    "postconfig": []
+  },
+  "proxy": false,
+  "fixed_ip": false,
+  "possibility_of_env_change": "low"
+}

@@ -1,0 +1,45 @@
+{
+  "id": "geek_ssl_renew",
+  "snapshot": "chrome",
+  "instruction": "我那几个网站的 SSL 证书快到期了。你帮我用 Certbot 自动续期一下，然后把 Nginx 重启一下让它生效。搞定后给我发个通知。",
+  "source": "mcp_demo",
+  "config": [
+    {
+      "type": "upload_file",
+      "parameters": {
+        "files": [
+          {
+            "local_path": "mcp_server/loader.py",
+            "path": "/home/user/OSWorld/mcp_server/loader.py"
+          },
+          {
+            "local_path": "mcp_server/servers/bash_server.py",
+            "path": "/home/user/OSWorld/mcp_server/servers/bash_server.py"
+          },
+          {
+            "local_path": "mcp_server/servers/edit_server.py",
+            "path": "/home/user/OSWorld/mcp_server/servers/edit_server.py"
+          },
+          {
+            "local_path": "mcp_server/registry.json",
+            "path": "/home/user/OSWorld/mcp_server/registry.json"
+          }
+        ]
+      }
+    }
+  ],
+  "trajectory": "trajectories/geek_ssl_renew",
+  "related_apps": [
+    "chrome"
+  ],
+  "evaluator": {
+    "func": "",
+    "result": {},
+    "expected": [],
+    "options": {},
+    "postconfig": []
+  },
+  "proxy": false,
+  "fixed_ip": false,
+  "possibility_of_env_change": "low"
+}

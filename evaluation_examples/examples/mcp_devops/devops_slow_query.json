@@ -1,0 +1,45 @@
+{
+  "id": "devops_slow_query",
+  "snapshot": "chrome",
+  "instruction": "最近数据库有点慢。你帮我分析一下 MySQL 的慢查询日志，把执行时间最长的 10 条 SQL 找出来。在 Word 里列出来，顺便把它们的 EXPLAIN 执行计划截图附上，我看看怎么优化。",
+  "source": "mcp_demo",
+  "config": [
+    {
+      "type": "upload_file",
+      "parameters": {
+        "files": [
+          {
+            "local_path": "mcp_server/loader.py",
+            "path": "/home/user/OSWorld/mcp_server/loader.py"
+          },
+          {
+            "local_path": "mcp_server/servers/bash_server.py",
+            "path": "/home/user/OSWorld/mcp_server/servers/bash_server.py"
+          },
+          {
+            "local_path": "mcp_server/servers/edit_server.py",
+            "path": "/home/user/OSWorld/mcp_server/servers/edit_server.py"
+          },
+          {
+            "local_path": "mcp_server/registry.json",
+            "path": "/home/user/OSWorld/mcp_server/registry.json"
+          }
+        ]
+      }
+    }
+  ],
+  "trajectory": "trajectories/devops_slow_query",
+  "related_apps": [
+    "chrome"
+  ],
+  "evaluator": {
+    "func": "",
+    "result": {},
+    "expected": [],
+    "options": {},
+    "postconfig": []
+  },
+  "proxy": false,
+  "fixed_ip": false,
+  "possibility_of_env_change": "low"
+}

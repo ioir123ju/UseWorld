@@ -1,0 +1,45 @@
+{
+  "id": "acad_pdf_rename",
+  "snapshot": "chrome",
+  "instruction": "我的 Zotero 文献库里好多 PDF 附件的文件名是乱码。你帮我根据文献的标题，把这些 PDF 文件都重命名一下，让它们和标题对上号。",
+  "source": "mcp_demo",
+  "config": [
+    {
+      "type": "upload_file",
+      "parameters": {
+        "files": [
+          {
+            "local_path": "mcp_server/loader.py",
+            "path": "/home/user/OSWorld/mcp_server/loader.py"
+          },
+          {
+            "local_path": "mcp_server/servers/bash_server.py",
+            "path": "/home/user/OSWorld/mcp_server/servers/bash_server.py"
+          },
+          {
+            "local_path": "mcp_server/servers/edit_server.py",
+            "path": "/home/user/OSWorld/mcp_server/servers/edit_server.py"
+          },
+          {
+            "local_path": "mcp_server/registry.json",
+            "path": "/home/user/OSWorld/mcp_server/registry.json"
+          }
+        ]
+      }
+    }
+  ],
+  "trajectory": "trajectories/acad_pdf_rename",
+  "related_apps": [
+    "chrome"
+  ],
+  "evaluator": {
+    "func": "",
+    "result": {},
+    "expected": [],
+    "options": {},
+    "postconfig": []
+  },
+  "proxy": false,
+  "fixed_ip": false,
+  "possibility_of_env_change": "low"
+}

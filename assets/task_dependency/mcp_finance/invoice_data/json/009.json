@@ -1,0 +1,108 @@
+{
+    "buyer": {
+        "address": "02837 Casey Shore Suite 399 North Sarah, FM 45099",
+        "company": "Martin, Baird and Fernandez",
+        "country": "Norway",
+        "email": null,
+        "name": "Robert Carroll",
+        "phone": [],
+        "vat_no": null
+    },
+    "invoice": {
+        "currency_code": "NGN",
+        "date": "05.03.2010",
+        "due_date": null,
+        "notes": null,
+        "number": "BmJ02507338557"
+    },
+    "payment": {
+        "account_number": null,
+        "bank_name": null,
+        "discount_amount": 21.12,
+        "discount_percentage": 18.69,
+        "due": 84.03,
+        "due_date": null,
+        "sub_total": 192.62,
+        "total": 740.08,
+        "total_tax": null
+    },
+    "products": [
+        {
+            "description": "revolutionize integrated partnerships",
+            "discount_percentage": null,
+            "hours": null,
+            "quantity": 5.73,
+            "total_price": 27.53,
+            "unit_price": 58.62,
+            "vat_amount": null
+        },
+        {
+            "description": "architect enterprise deliverables",
+            "discount_percentage": null,
+            "hours": null,
+            "quantity": 9.62,
+            "total_price": 991.72,
+            "unit_price": 23.58,
+            "vat_amount": null
+        },
+        {
+            "description": "repurpose sticky initiatives",
+            "discount_percentage": null,
+            "hours": null,
+            "quantity": 6.82,
+            "total_price": 690.45,
+            "unit_price": 70.65,
+            "vat_amount": null
+        },
+        {
+            "description": "disintermediate efficient info-mediaries",
+            "discount_percentage": null,
+            "hours": null,
+            "quantity": 6.06,
+            "total_price": 445.18,
+            "unit_price": 96.79,
+            "vat_amount": null
+        },
+        {
+            "description": "visualize magnetic experiences",
+            "discount_percentage": null,
+            "hours": null,
+            "quantity": 1.58,
+            "total_price": 129.4,
+            "unit_price": 46.01,
+            "vat_amount": null
+        },
+        {
+            "description": "synthesize cross-media web services",
+            "discount_percentage": null,
+            "hours": null,
+            "quantity": 8.78,
+            "total_price": 132.11,
+            "unit_price": 13.33,
+            "vat_amount": null
+        },
+        {
+            "description": "expedite sticky e-tailers",
+            "discount_percentage": null,
+            "hours": null,
+            "quantity": 3.1,
+            "total_price": 108.67,
+            "unit_price": 22.65,
+            "vat_amount": null
+        }
+    ],
+    "seller": {
+        "address": "034 Troy Spur Suite 171 West Christineton, TN 76983",
+        "company": "Solomon, Hale and Smith",
+        "country": null,
+        "email": null,
+        "name": null,
+        "phone": [],
+        "vat_no": "Ny80384336866",
+        "website": null
+    },
+    "supplier": {
+        "address": null,
+        "name": null
+    }
+}

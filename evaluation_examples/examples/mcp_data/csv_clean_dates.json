@@ -1,0 +1,63 @@
+{
+  "id": "csv_clean_dates",
+  "snapshot": "chrome",
+  "instruction": "清洗/home/user/OSWorld/raw_data.csv数据：删除空行、标准化日期格式（MM/DD/YYYY → YYYY-MM-DD），输出到/home/user/OSWorld/clean_data.csv。",
+  "source": "mcp_demo",
+  "config": [
+    {
+      "type": "upload_file",
+      "parameters": {
+        "files": [
+          {
+            "local_path": "mcp_server/loader.py",
+            "path": "/home/user/OSWorld/mcp_server/loader.py"
+          },
+          {
+            "local_path": "mcp_server/servers/bash_server.py",
+            "path": "/home/user/OSWorld/mcp_server/servers/bash_server.py"
+          },
+          {
+            "local_path": "mcp_server/servers/edit_server.py",
+            "path": "/home/user/OSWorld/mcp_server/servers/edit_server.py"
+          },
+          {
+            "local_path": "mcp_server/registry.json",
+            "path": "/home/user/OSWorld/mcp_server/registry.json"
+          },
+          {
+            "local_path": "assets/task_dependency/mcp_data/csv_clean_dates_raw_data.csv",
+            "path": "/home/user/OSWorld/raw_data.csv"
+          },
+          {
+            "local_path": "assets/task_dependency/mcp_data/csv_clean_dates_clean_data.csv",
+            "path": "/home/user/OSWorld/csv_clean_dates_clean_data.csv"
+          }
+        ]
+      }
+    }
+  ],
+  "trajectory": "trajectories/csv_clean_dates",
+  "related_apps": [
+    "chrome"
+  ],
+  "evaluator": {
+    "func": "compare_csv",
+    "result": {
+      "type": "vm_file",
+      "path": "/home/user/OSWorld/clean_data.csv",
+      "dest": "clean_data.csv"
+    },
+    "expected": {
+      "type": "vm_file",
+      "path": "/home/user/OSWorld/csv_clean_dates_clean_data.csv",
+      "dest": "csv_clean_dates_clean_data.csv"
+    },
+    "options": {
+      "strip_trailing_blank": true
+    },
+    "postconfig": []
+  },
+  "proxy": false,
+  "fixed_ip": false,
+  "possibility_of_env_change": "low"
+}

@@ -1,0 +1,65 @@
+{
+  "id": "hr_offer_batch",
+  "snapshot": "chrome",
+  "instruction": "根据 /home/user/candidates.xlsx 里的名单和薪资，用咱们的 Word 模板生成 10 份 docx格式的Offer(模版在 /home/user/offer_template.docx 里)。生成之后，检查有没有谁的薪资数字格式错了（比如多写了个零）。修改完成，没问题的就转成PDF放在/home/user/Offers/ 目录下准备发。",
+  "source": "mcp_demo",
+  "config": [
+    {
+      "type": "upload_file",
+      "parameters": {
+        "files": [
+          {
+            "local_path": "mcp_server/loader.py",
+            "path": "/home/user/OSWorld/mcp_server/loader.py"
+          },
+          {
+            "local_path": "mcp_server/servers/bash_server.py",
+            "path": "/home/user/OSWorld/mcp_server/servers/bash_server.py"
+          },
+          {
+            "local_path": "mcp_server/servers/edit_server.py",
+            "path": "/home/user/OSWorld/mcp_server/servers/edit_server.py"
+          },
+          {
+            "local_path": "mcp_server/registry.json",
+            "path": "/home/user/OSWorld/mcp_server/registry.json"
+          },
+          {
+            "local_path": "assets/task_dependency/mcp_hr/candidates.xlsx",
+            "path": "/home/user/candidates.xlsx"
+          },
+          {
+            "local_path": "assets/task_dependency/mcp_hr/candidates_correct.xlsx",
+            "path": "/home/user/candidates_correct.xlsx"
+          },
+          {
+            "local_path": "assets/task_dependency/mcp_hr/offer_template.docx",
+            "path": "/home/user/offer_template.docx"
+          }
+        ]
+      }
+    }
+  ],
+  "trajectory": "trajectories/hr_offer_batch",
+  "related_apps": [
+    "chrome"
+  ],
+  "evaluator": {
+    "func": "check_offer_batch",
+    "result": {
+      "type": "vm_directory",
+      "path": "/home/user/Offers",
+      "dest": "Offers"
+    },
+    "expected": {
+      "type": "vm_file",
+      "path": "/home/user/candidates_correct.xlsx",
+      "dest": "candidates_correct.xlsx"
+    },
+    "options": {},
+    "postconfig": []
+  },
+  "proxy": false,
+  "fixed_ip": false,
+  "possibility_of_env_change": "low"
+}

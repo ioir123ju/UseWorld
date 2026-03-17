@@ -1,0 +1,16 @@
+﻿asset_id,asset_name,category,location,purchase_date,value,responsible_person
+IT-001,Laptop-Dell XPS 15,Electronics,Room 101,2023-01-15,1800,John Smith
+IT-002,Desktop-HP EliteDesk,Electronics,Room 102,2023-02-20,1200,Emma Johnson
+IT-003,Monitor-LG 27UL850,Electronics,Room 103,2023-03-10,600,Michael Brown
+IT-004,Printer-Canon imageCLASS,Office Equipment,Room 201,2023-01-25,400,Sarah Davis
+IT-005,Scanner-Epson WorkForce,Office Equipment,Room 202,2023-04-05,350,David Wilson
+IT-006,Projector-BenQ MH535,Office Equipment,Conference Room,2023-05-12,900,Lisa Miller
+IT-007,Server-HPE ProLiant,IT Equipment,Server Room,2023-06-18,3500,Robert Taylor
+IT-008,Switch-Cisco SG350,Networking,Server Room,2023-07-22,800,Jennifer Anderson
+IT-009,Router-Netgear Nighthawk,Networking,IT Office,2023-08-30,200,Thomas Martinez
+IT-010,IP Phone-Polycom VVX,Telecom,Reception,2023-09-05,300,Maria Garcia
+IT-011,Webcam-Logitech Brio,Electronics,Meeting Room,2023-10-11,250,William Rodriguez
+IT-012,Conference System-Jabra Speak,Conference,Conference Room,2023-11-15,1200,Jessica Lee
+IT-013,External SSD-Samsung T7,Storage,Storage Room,2023-12-20,150,James Thomas
+IT-014,USB Drive-SanDisk Extreme,Storage,IT Department,2024-01-08,80,Patricia Jackson
+IT-015,Shredder-AmazonBasics,Office Equipment,Admin Office,2024-02-14,120,Charles White

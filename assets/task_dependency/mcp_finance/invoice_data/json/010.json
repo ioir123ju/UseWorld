@@ -1,0 +1,54 @@
+{
+    "buyer": {
+        "address": "445 Daniels Plaza North Janice, DE 63679",
+        "company": "Bolton Group",
+        "country": "United States of America",
+        "email": null,
+        "name": "Kim Paul",
+        "phone": [],
+        "vat_no": null
+    },
+    "invoice": {
+        "currency_code": "BBD",
+        "date": "24.05.1998",
+        "due_date": null,
+        "notes": null,
+        "number": "scC07301458258"
+    },
+    "payment": {
+        "account_number": null,
+        "bank_name": null,
+        "discount_amount": 29.69,
+        "discount_percentage": 6.1,
+        "due": 162.16,
+        "due_date": null,
+        "sub_total": 110.25,
+        "total": 580.49,
+        "total_tax": null
+    },
+    "products": [
+        {
+            "description": "re-intermediate clicks-and-mortar networks",
+            "discount_percentage": null,
+            "hours": null,
+            "quantity": 4.84,
+            "total_price": 405.12,
+            "unit_price": 29.04,
+            "vat_amount": null
+        }
+    ],
+    "seller": {
+        "address": "65225 Mark Square South Taylor, GU 48233",
+        "company": "Kerr Ltd",
+        "country": null,
+        "email": null,
+        "name": null,
+        "phone": [],
+        "vat_no": "Ll44597743873",
+        "website": null
+    },
+    "supplier": {
+        "address": null,
+        "name": null
+    }
+}

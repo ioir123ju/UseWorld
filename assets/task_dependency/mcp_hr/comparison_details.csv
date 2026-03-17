@@ -1,0 +1,9 @@
+﻿employee_id,name,payroll_social_security,bank_social_security,social_security_diff,payroll_housing_fund,bank_housing_fund,housing_fund_diff,payroll_total,bank_total,total_diff,difference_flag,notes
+E001,Alice Smith,3000,3000.0,0.0,2000,2000.0,0.0,5000,5000.0,0.0,False,
+E002,Bob Johnson,3250,3100.0,150.0,2080,2080.0,0.0,5330,5180.0,150.0,True,社保差异: 3250.0 vs 3100.0
+E003,Charlie Davis,3200,3200.0,0.0,2160,2160.0,0.0,5360,5360.0,0.0,False,
+E004,Diana Lee,3300,3300.0,0.0,2040,2240.0,-200.0,5340,5540.0,-200.0,True,公积金差异: 2040.0 vs 2240.0
+E005,Ethan Brown,3400,3400.0,0.0,2320,2320.0,0.0,5720,5720.0,0.0,False,
+E006,Fiona Chen,3550,3500.0,50.0,2400,2400.0,0.0,5950,5900.0,50.0,True,社保差异: 3550.0 vs 3500.0
+E007,George Wilson,3600,3600.0,0.0,2480,2480.0,0.0,6080,6080.0,0.0,False,
+E008,Helen Taylor,3700,3700.0,0.0,2560,2560.0,0.0,6260,6260.0,0.0,False,

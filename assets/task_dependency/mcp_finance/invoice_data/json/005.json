@@ -1,0 +1,54 @@
+{
+    "buyer": {
+        "address": "7131 Cordova Isle West Jacob, VA 57818",
+        "company": "Martin-Patterson",
+        "country": "Tajikistan",
+        "email": null,
+        "name": "Gregory Crawford",
+        "phone": [],
+        "vat_no": null
+    },
+    "invoice": {
+        "currency_code": "UAH",
+        "date": "12.12.1999",
+        "due_date": null,
+        "notes": null,
+        "number": "rEe64264577561"
+    },
+    "payment": {
+        "account_number": null,
+        "bank_name": null,
+        "discount_amount": 16.53,
+        "discount_percentage": 16.92,
+        "due": 157.29,
+        "due_date": null,
+        "sub_total": 98.17,
+        "total": 310.57,
+        "total_tax": null
+    },
+    "products": [
+        {
+            "description": "scale distributed bandwidth",
+            "discount_percentage": null,
+            "hours": null,
+            "quantity": 5.52,
+            "total_price": 621.97,
+            "unit_price": 26.7,
+            "vat_amount": null
+        }
+    ],
+    "seller": {
+        "address": "825 Price Gardens Apt. 071 Mooreland, DC 81208",
+        "company": "Riley-Chang",
+        "country": null,
+        "email": null,
+        "name": null,
+        "phone": [],
+        "vat_no": "FU22986869303",
+        "website": null
+    },
+    "supplier": {
+        "address": null,
+        "name": null
+    }
+}

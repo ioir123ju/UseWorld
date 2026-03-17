@@ -1,0 +1,72 @@
+{
+  "id": "hr_social_security_audit",
+  "snapshot": "chrome",
+  "instruction": "财务导出了工资表/home/user/payroll.xlsx，银行发来了流水单/home/user/bank_statement.pdf。你帮我核对一下这两个文件里的社保公积金金额。如果有对不上的，在工资表里把那些人名标红后存放在/home/user/payroll_audit.xlsx，我得知道差在哪。",
+  "source": "mcp_demo",
+  "config": [
+    {
+      "type": "upload_file",
+      "parameters": {
+        "files": [
+          {
+            "local_path": "mcp_server/loader.py",
+            "path": "/home/user/OSWorld/mcp_server/loader.py"
+          },
+          {
+            "local_path": "mcp_server/servers/bash_server.py",
+            "path": "/home/user/OSWorld/mcp_server/servers/bash_server.py"
+          },
+          {
+            "local_path": "mcp_server/servers/edit_server.py",
+            "path": "/home/user/OSWorld/mcp_server/servers/edit_server.py"
+          },
+          {
+            "local_path": "mcp_server/registry.json",
+            "path": "/home/user/OSWorld/mcp_server/registry.json"
+          },
+          {
+            "local_path": "assets/task_dependency/mcp_hr/payroll.xlsx",
+            "path": "/home/user/payroll.xlsx"
+          },
+          {
+            "local_path": "assets/task_dependency/mcp_hr/payroll_gold.xlsx",
+            "path": "/home/user/payroll_gold.xlsx"
+          },
+          {
+            "local_path": "assets/task_dependency/mcp_hr/bank_statement.pdf",
+            "path": "/home/user/bank_statement.pdf"
+          }
+        ]
+      }
+    }
+  ],
+  "trajectory": "trajectories/hr_social_security_audit",
+  "related_apps": [
+    "chrome"
+  ],
+  "evaluator": {
+    "func": "check_excel_highlight_diff",
+    "result": {
+      "type": "vm_file",
+      "path": "/home/user/payroll_audit.xlsx",
+      "dest": "payroll.xlsx"
+    },
+    "expected": [
+      {
+        "type": "vm_file",
+        "path": "/home/user/payroll_gold.xlsx",
+        "dest": "payroll_gold.xlsx"
+      }
+    ],
+    "options": {
+      "key_column": "employee_id",
+      "compare_columns": ["social_security", "housing_fund"],
+      "highlight_column": "name",
+      "name_column": "name"
+    },
+    "postconfig": []
+  },
+  "proxy": false,
+  "fixed_ip": false,
+  "possibility_of_env_change": "low"
+}

@@ -1,0 +1,63 @@
+{
+  "id": "fin_invoice_archive",
+  "snapshot": "chrome",
+  "instruction": "/home/user/invoice_data文件夹里有20个发票图片。帮我用OCR识别一下里面的发票号和日期，重命名成 日期_发票号 的格式，然后按年份整理到/home/user/invoice_archive/下不同的子文件夹里。",
+  "source": "mcp_demo",
+  "config": [
+    {
+      "type": "upload_file",
+      "parameters": {
+        "files": [
+          {
+            "local_path": "mcp_server/loader.py",
+            "path": "/home/user/OSWorld/mcp_server/loader.py"
+          },
+          {
+            "local_path": "mcp_server/servers/bash_server.py",
+            "path": "/home/user/OSWorld/mcp_server/servers/bash_server.py"
+          },
+          {
+            "local_path": "mcp_server/servers/edit_server.py",
+            "path": "/home/user/OSWorld/mcp_server/servers/edit_server.py"
+          },
+          {
+            "local_path": "mcp_server/registry.json",
+            "path": "/home/user/OSWorld/mcp_server/registry.json"
+          },
+          {
+            "local_path": "assets/task_dependency/mcp_finance/invoice_data.tar.gz",
+            "path": "/home/user/invoice_data.tar.gz"
+          }
+        ]
+      }
+    },
+    {
+      "type": "command",
+      "parameters": {
+        "command": "cd /home/user && tar -xzf invoice_data.tar.gz -C /home/user/invoice_data 2>/dev/null",
+        "shell": true
+      }
+    }
+  ],
+  "trajectory": "trajectories/fin_invoice_archive",
+  "related_apps": [
+    "chrome"
+  ],
+  "evaluator": {
+    "func": "check_invoice_archive",
+    "result": {
+      "type": "vm_directory",
+      "path": "/home/user/invoice_archive",
+      "dest": "invoice_archive"
+    },
+    "expected": {
+      "type": "cache_file",
+      "path": "assets/task_dependency/mcp_finance/invoice_data"
+    },
+    "options": {},
+    "postconfig": []
+  },
+  "proxy": false,
+  "fixed_ip": false,
+  "possibility_of_env_change": "low"
+}

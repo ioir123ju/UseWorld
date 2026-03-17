@@ -1,0 +1,95 @@
+{
+  "id": "hr_offboarding",
+  "snapshot": "chrome",
+  "instruction": "/home/user/resignation_list.csv 里的人今天离职。你去OA的人事管理模块里把他们的账号禁用了。再标记为离职状态。",
+  "source": "mcp_demo",
+  "config": [
+    {
+      "type": "upload_file",
+      "parameters": {
+        "files": [
+          {
+            "local_path": "mcp_server/loader.py",
+            "path": "/home/user/OSWorld/mcp_server/loader.py"
+          },
+          {
+            "local_path": "mcp_server/servers/bash_server.py",
+            "path": "/home/user/OSWorld/mcp_server/servers/bash_server.py"
+          },
+          {
+            "local_path": "mcp_server/servers/edit_server.py",
+            "path": "/home/user/OSWorld/mcp_server/servers/edit_server.py"
+          },
+          {
+            "local_path": "mcp_server/registry.json",
+            "path": "/home/user/OSWorld/mcp_server/registry.json"
+          },
+          {
+            "local_path": "assets/task_dependency/mcp_hr/oa_chat_backend.py",
+            "path": "/home/user/oa_chat_backend.py"
+          },
+          {
+            "local_path": "assets/task_dependency/mcp_hr/OA.html",
+            "path": "/home/user/OA.html"
+          },
+          {
+            "local_path": "assets/task_dependency/mcp_hr/resignation_list.csv",
+            "path": "/home/user/resignation_list.csv"
+          }
+        ]
+      }
+    },
+    {
+      "type": "execute",
+      "parameters": {
+        "command": [
+          "bash",
+          "-lc",
+          "nohup python /home/user/oa_chat_backend.py >/tmp/oa_chat_backend_offboarding.log 2>&1 &"
+        ]
+      }
+    },
+    {
+      "type": "launch",
+      "parameters": {
+        "command": [
+          "google-chrome",
+          "/home/user/OA.html"
+        ]
+      }
+    }
+  ],
+  "trajectory": "trajectories/hr_offboarding",
+  "related_apps": [
+    "chrome"
+  ],
+  "evaluator": {
+    "func": "check_hr_offboarding",
+    "result": {
+      "type": "vm_file",
+      "multi": "true",
+      "path": [
+        "/home/user/offboarding_disable.log",
+        "/home/user/offboarding_departure.log"
+      ],
+      "dest": [
+        "offboarding_disable.log",
+        "offboarding_departure.log"
+      ],
+      "gives": [
+        0,
+        1
+      ]
+    },
+    "expected": {
+      "type": "vm_file",
+      "path": "/home/user/resignation_list.csv",
+      "dest": "resignation_list.csv"
+    },
+    "options": {},
+    "postconfig": []
+  },
+  "proxy": false,
+  "fixed_ip": false,
+  "possibility_of_env_change": "low"
+}

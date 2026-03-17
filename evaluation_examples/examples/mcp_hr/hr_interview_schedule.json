@@ -1,0 +1,77 @@
+{
+  "id": "hr_interview_schedule",
+  "snapshot": "chrome",
+  "instruction": "我要安排一个 5 个面试官都参加的群面。/home/user/interview_schedules下有他们的日历文件（.ics），写代码读取并找出共同空闲的3个时间段。以Weekday, Month DD, YYYY, HH:MM AM/PM - HH:MM AM/PM的格式写入/home/user/interview_schedules/interview_schedule.txt文件中。",
+  "source": "mcp_demo",
+  "config": [
+    {
+      "type": "upload_file",
+      "parameters": {
+        "files": [
+          {
+            "local_path": "mcp_server/loader.py",
+            "path": "/home/user/OSWorld/mcp_server/loader.py"
+          },
+          {
+            "local_path": "mcp_server/servers/bash_server.py",
+            "path": "/home/user/OSWorld/mcp_server/servers/bash_server.py"
+          },
+          {
+            "local_path": "mcp_server/servers/edit_server.py",
+            "path": "/home/user/OSWorld/mcp_server/servers/edit_server.py"
+          },
+          {
+            "local_path": "mcp_server/registry.json",
+            "path": "/home/user/OSWorld/mcp_server/registry.json"
+          },
+          {
+            "local_path": "assets/task_dependency/mcp_hr/interviewer_1.ics",
+            "path": "/home/user/interview_schedules/interviewer_1.ics"
+          },
+          {
+            "local_path": "assets/task_dependency/mcp_hr/interviewer_2.ics",
+            "path": "/home/user/interview_schedules/interviewer_2.ics"
+          },
+          {
+            "local_path": "assets/task_dependency/mcp_hr/interviewer_3.ics",
+            "path": "/home/user/interview_schedules/interviewer_3.ics"
+          },
+          {
+            "local_path": "assets/task_dependency/mcp_hr/interviewer_4.ics",
+            "path": "/home/user/interview_schedules/interviewer_4.ics"
+          },
+          {
+            "local_path": "assets/task_dependency/mcp_hr/interviewer_5.ics",
+            "path": "/home/user/interview_schedules/interviewer_5.ics"
+          },
+          {
+            "local_path": "assets/task_dependency/mcp_hr/interview_schedule_gold.txt",
+            "path": "/home/user/interview_schedules/interview_schedule_gold.txt"
+          }
+        ]
+      }
+    }
+  ],
+  "trajectory": "trajectories/hr_interview_schedule",
+  "related_apps": [
+    "chrome"
+  ],
+  "evaluator": {
+    "func": "check_text_lines_unordered",
+    "result": {
+      "type": "vm_file",
+      "path": "/home/user/interview_schedules/interview_schedule.txt",
+      "dest": "interview_schedule.txt"
+    },
+    "expected": {
+      "type": "vm_file",
+      "path": "/home/user/interview_schedules/interview_schedule_gold.txt",
+      "dest": "interview_schedule_gold.txt"
+    },
+    "options": {},
+    "postconfig": []
+  },
+  "proxy": false,
+  "fixed_ip": false,
+  "possibility_of_env_change": "low"
+}

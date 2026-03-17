@@ -1,0 +1,63 @@
+{
+    "buyer": {
+        "address": "8806 Louis Ways Mckinneyburgh, NH 31162",
+        "company": "Gutierrez-White",
+        "country": "Fiji",
+        "email": null,
+        "name": "Anthony Henderson",
+        "phone": [],
+        "vat_no": null
+    },
+    "invoice": {
+        "currency_code": "BDT",
+        "date": "27.08.2004",
+        "due_date": null,
+        "notes": null,
+        "number": "oxf96600358520"
+    },
+    "payment": {
+        "account_number": null,
+        "bank_name": null,
+        "discount_amount": 30.31,
+        "discount_percentage": 15.64,
+        "due": 182.87,
+        "due_date": null,
+        "sub_total": 193.29,
+        "total": 603.68,
+        "total_tax": null
+    },
+    "products": [
+        {
+            "description": "mesh transparent e-markets",
+            "discount_percentage": null,
+            "hours": null,
+            "quantity": 5.63,
+            "total_price": 399.74,
+            "unit_price": 14.78,
+            "vat_amount": null
+        },
+        {
+            "description": "optimize real-time e-markets",
+            "discount_percentage": null,
+            "hours": null,
+            "quantity": 2.09,
+            "total_price": 626.55,
+            "unit_price": 41.54,
+            "vat_amount": null
+        }
+    ],
+    "seller": {
+        "address": "398 Lauren Bypass West Christine, WY 31006",
+        "company": "Patel-Sanchez",
+        "country": null,
+        "email": null,
+        "name": null,
+        "phone": [],
+        "vat_no": "zc39404041714",
+        "website": null
+    },
+    "supplier": {
+        "address": null,
+        "name": null
+    }
+}

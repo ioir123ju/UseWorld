@@ -1,0 +1,69 @@
+{
+  "id": "fin_expense_precheck",
+  "snapshot": "chrome",
+  "instruction": "/home/user/finance_expense.xlsx 是员工提交的报销单 Excel。你帮我先审一遍，看看有没有晚上 10 点前打车还超过 50 块的。把这些违规记录到通报模版/home/user/policy_violation_notice_template.docx里，存为/home/user/over_limit_expenses.docx,我去通报给部门。",
+  "source": "mcp_demo",
+  "config": [
+    {
+      "type": "upload_file",
+      "parameters": {
+        "files": [
+          {
+            "local_path": "mcp_server/loader.py",
+            "path": "/home/user/OSWorld/mcp_server/loader.py"
+          },
+          {
+            "local_path": "mcp_server/servers/bash_server.py",
+            "path": "/home/user/OSWorld/mcp_server/servers/bash_server.py"
+          },
+          {
+            "local_path": "mcp_server/servers/edit_server.py",
+            "path": "/home/user/OSWorld/mcp_server/servers/edit_server.py"
+          },
+          {
+            "local_path": "mcp_server/registry.json",
+            "path": "/home/user/OSWorld/mcp_server/registry.json"
+          },
+          {
+            "local_path": "assets/task_dependency/mcp_finance/finance_expense.xlsx",
+            "path": "/home/user/finance_expense.xlsx"
+          },
+          {
+            "local_path": "assets/task_dependency/mcp_finance/policy_violation_notice_template.docx",
+            "path": "/home/user/policy_violation_notice_template.docx"
+          }
+        ]
+      }
+    }
+  ],
+  "trajectory": "trajectories/fin_expense_precheck",
+  "related_apps": [
+    "chrome"
+  ],
+  "evaluator": {
+    "func": "check_expense_precheck",
+    "result": {
+      "type": "vm_file",
+      "path": "/home/user/over_limit_expenses.docx",
+      "dest": "over_limit_expenses.docx"
+    },
+    "expected": [
+      {
+        "type": "vm_file",
+        "path": "/home/user/finance_expense.xlsx",
+        "dest": "finance_expense.xlsx"
+      }
+    ],
+    "options": {
+      "time_column": "Time",
+      "amount_column": "Amount",
+      "expense_type_column": "Expense_Type",
+      "employee_id_column": "Employee_ID",
+      "employee_name_column": "Employee_Name"
+    },
+    "postconfig": []
+  },
+  "proxy": false,
+  "fixed_ip": false,
+  "possibility_of_env_change": "low"
+}

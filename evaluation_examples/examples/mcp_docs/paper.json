@@ -1,0 +1,61 @@
+{
+    "id": "paper_search",
+    "snapshot": "chrome",
+    "instruction": "帮我把查找最近两年关于GUI Agent的论文20篇，要作者、标题。以author, title列保存为表格，表格保存到/home/user/OSWorld/paper.csv文件中。",
+    "source": "mcp_demo",
+    "config": [
+      {
+        "type": "upload_file",
+        "parameters": {
+          "files": [
+            {
+              "local_path": "mcp_server/loader.py",
+              "path": "/home/user/OSWorld/mcp_server/loader.py"
+            },
+            {
+              "local_path": "mcp_server/servers/bash_server.py",
+              "path": "/home/user/OSWorld/mcp_server/servers/bash_server.py"
+            },
+            {
+              "local_path": "mcp_server/servers/edit_server.py",
+              "path": "/home/user/OSWorld/mcp_server/servers/edit_server.py"
+            },
+            {
+              "local_path": "mcp_server/registry.json",
+              "path": "/home/user/OSWorld/mcp_server/registry.json"
+            }
+          ]
+        }
+      },
+      {
+        "type": "execute",
+        "parameters": {
+          "command": "uv tool install arxiv-mcp-server",
+          "shell": true
+        }
+      }
+    ],
+    "trajectory": "trajectories/",
+    "related_apps": [
+      "chrome"
+    ],
+    "evaluator": {
+    "func": "check_csv_columns",
+    "result": {
+      "type": "vm_file",
+      "path": "/home/user/OSWorld/paper.csv",
+      "dest": "paper.csv"
+    },
+      "expected": [],
+    "options": {
+      "required": ["author", "title"]
+    },
+      "postconfig": []
+    },
+    "proxy": false,
+    "fixed_ip": false,
+    "possibility_of_env_change": "low"
+  }
+  
+  
+  

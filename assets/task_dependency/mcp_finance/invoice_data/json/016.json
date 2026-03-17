@@ -1,0 +1,108 @@
+{
+    "buyer": {
+        "address": "31174 Shannon Run Apt. 107 Lake Ellenhaven, WI 91146",
+        "company": "Baldwin-Cordova",
+        "country": "Cameroon",
+        "email": null,
+        "name": "Curtis Pugh",
+        "phone": [],
+        "vat_no": null
+    },
+    "invoice": {
+        "currency_code": "UZS",
+        "date": "21.06.2002",
+        "due_date": null,
+        "notes": null,
+        "number": "lfV70905906487"
+    },
+    "payment": {
+        "account_number": null,
+        "bank_name": null,
+        "discount_amount": 39.51,
+        "discount_percentage": 13.94,
+        "due": 130.91,
+        "due_date": null,
+        "sub_total": 152.27,
+        "total": 966.49,
+        "total_tax": null
+    },
+    "products": [
+        {
+            "description": "grow user-centric convergence",
+            "discount_percentage": null,
+            "hours": null,
+            "quantity": 9.43,
+            "total_price": 524.97,
+            "unit_price": 95.03,
+            "vat_amount": null
+        },
+        {
+            "description": "orchestrate end-to-end markets",
+            "discount_percentage": null,
+            "hours": null,
+            "quantity": 2.91,
+            "total_price": 559.32,
+            "unit_price": 20.88,
+            "vat_amount": null
+        },
+        {
+            "description": "facilitate viral applications",
+            "discount_percentage": null,
+            "hours": null,
+            "quantity": 2.64,
+            "total_price": 503.78,
+            "unit_price": 74.43,
+            "vat_amount": null
+        },
+        {
+            "description": "streamline dynamic eyeballs",
+            "discount_percentage": null,
+            "hours": null,
+            "quantity": 3.85,
+            "total_price": 351.53,
+            "unit_price": 69.56,
+            "vat_amount": null
+        },
+        {
+            "description": "visualize bricks-and-clicks technologies",
+            "discount_percentage": null,
+            "hours": null,
+            "quantity": 5.2,
+            "total_price": 141.99,
+            "unit_price": 92.8,
+            "vat_amount": null
+        },
+        {
+            "description": "incentivize value-added metrics",
+            "discount_percentage": null,
+            "hours": null,
+            "quantity": 5.27,
+            "total_price": 195.92,
+            "unit_price": 48.35,
+            "vat_amount": null
+        },
+        {
+            "description": "redefine ubiquitous markets",
+            "discount_percentage": null,
+            "hours": null,
+            "quantity": 8.33,
+            "total_price": 996.15,
+            "unit_price": 28.78,
+            "vat_amount": null
+        }
+    ],
+    "seller": {
+        "address": "06944 Marshall Extensions Davisshire, ND 21896",
+        "company": "Sandoval-Bautista",
+        "country": null,
+        "email": null,
+        "name": null,
+        "phone": [],
+        "vat_no": "ES39367284442",
+        "website": null
+    },
+    "supplier": {
+        "address": null,
+        "name": null
+    }
+}

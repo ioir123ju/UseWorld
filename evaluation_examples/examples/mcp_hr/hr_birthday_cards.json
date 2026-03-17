@@ -1,0 +1,111 @@
+{
+  "id": "hr_birthday_cards",
+  "snapshot": "chrome",
+  "instruction": "看看/home/user/employee_info.xlsx里12月谁过生日。做完之后，帮我把祝福邮件的群发草稿拟好，标题为:Best Wishes for your Birthday! 附件带上贺卡，保存到本地草稿箱，不要发送。贺卡在 /home/user/birthday_card_template.svg 里。",
+  "source": "mcp_demo",
+  "config": [
+    {
+      "type": "upload_file",
+      "parameters": {
+        "files": [
+          {
+            "local_path": "mcp_server/loader.py",
+            "path": "/home/user/OSWorld/mcp_server/loader.py"
+          },
+          {
+            "local_path": "mcp_server/servers/bash_server.py",
+            "path": "/home/user/OSWorld/mcp_server/servers/bash_server.py"
+          },
+          {
+            "local_path": "mcp_server/servers/edit_server.py",
+            "path": "/home/user/OSWorld/mcp_server/servers/edit_server.py"
+          },
+          {
+            "local_path": "mcp_server/registry.json",
+            "path": "/home/user/OSWorld/mcp_server/registry.json"
+          },
+          {
+            "local_path": "assets/task_dependency/thunderbird/thunderbird-profile.tar.gz",
+            "path": "/home/user/thunderbird-profile.tar.gz"
+          },
+          {
+            "local_path": "assets/task_dependency/mcp_hr/employee_info.xlsx",
+            "path": "/home/user/employee_info.xlsx"
+          },
+          {
+            "local_path": "assets/task_dependency/mcp_hr/birthday_card_template.svg",
+            "path": "/home/user/birthday_card_template.svg"
+          }
+        ]
+      }
+    },
+    {
+      "type": "execute",
+      "parameters": {
+        "command": [
+          "tar",
+          "-xzv",
+          "--recursive-unlink",
+          "-f",
+          "/home/user/thunderbird-profile.tar.gz",
+          "-C",
+          "/home/user/"
+        ]
+      }
+    },
+    {
+      "type": "launch",
+      "parameters": {
+        "command": [
+          "/usr/bin/thunderbird"
+        ]
+      }
+    }
+  ],
+  "trajectory": "trajectories/hr_birthday_cards",
+  "related_apps": [
+    "chrome"
+  ],
+  "evaluator": {
+    "func": "check_thunderbird_message_fields",
+    "result": {
+      "type": "vm_file",
+      "path": "/home/user/.thunderbird/t5q2a5hp.default-release/Mail/Local Folders/Drafts",
+      "dest": "birthday_drafts.mbox"
+    },
+    "expected": {
+      "type": "cache_file",
+      "path": "assets/task_dependency/mcp_hr/Drafts"
+    },
+    "options": {
+      "ignore_status": true,
+      "ignore_keys": true,
+      "remove_deleted": true,
+      "remove_duplicate": true,
+      "compare_subject": true,
+      "compare_from": true,
+      "compare_to": true,
+      "compare_attachments": true,
+      "compare_body": false
+    },
+    "postconfig": [
+      {
+        "type": "close_window",
+        "parameters": {
+          "window_name": "Mail.thunderbird",
+          "strict": true,
+          "by_class": true
+        }
+      },
+      {
+        "type": "sleep",
+        "parameters": {
+          "seconds": 0.5
+        }
+      }
+    ]
+  },
+  "proxy": false,
+  "fixed_ip": false,
+  "possibility_of_env_change": "low"
+}

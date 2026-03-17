@@ -1,0 +1,65 @@
+{
+  "id": "fin_payment_plan",
+  "snapshot": "chrome",
+  "instruction": "/home/user/contracts文件夹里有 10 份供应商合同。你帮我看看它们的付款账期是多久。结合发票日期，帮我算一下2025-03-15到025-03-20日之间需要给哪些供应商付款，生成一张按金额排序的付款计划表, 放在/home/user/payment_plan.xlsx文件中。",
+  "source": "mcp_demo",
+  "config": [
+    {
+      "type": "upload_file",
+      "parameters": {
+        "files": [
+          {
+            "local_path": "mcp_server/loader.py",
+            "path": "/home/user/OSWorld/mcp_server/loader.py"
+          },
+          {
+            "local_path": "mcp_server/servers/bash_server.py",
+            "path": "/home/user/OSWorld/mcp_server/servers/bash_server.py"
+          },
+          {
+            "local_path": "mcp_server/servers/edit_server.py",
+            "path": "/home/user/OSWorld/mcp_server/servers/edit_server.py"
+          },
+          {
+            "local_path": "mcp_server/registry.json",
+            "path": "/home/user/OSWorld/mcp_server/registry.json"
+          },
+          {
+            "local_path": "tools/generate_payment_plan_contracts.py",
+            "path": "/home/user/generate_contracts.py"
+          }
+        ]
+      }
+    },
+    {
+      "type": "command",
+      "parameters": {
+        "command": "cd /home/user && python3 generate_contracts.py",
+        "shell": true
+      }
+    }
+  ],
+  "trajectory": "trajectories/fin_payment_plan",
+  "related_apps": [
+    "chrome"
+  ],
+  "evaluator": {
+    "func": "check_payment_plan",
+    "result": {
+      "type": "vm_file",
+      "path": "/home/user/payment_plan.xlsx",
+      "dest": "payment_plan.xlsx"
+    },
+    "expected": [
+      {
+        "type": "cache_file",
+        "path": "assets/task_dependency/mcp_finance/payment_plan_gold.xlsx"
+      }
+    ],
+    "options": {},
+    "postconfig": []
+  },
+  "proxy": false,
+  "fixed_ip": false,
+  "possibility_of_env_change": "low"
+}

@@ -1,0 +1,63 @@
+{
+    "buyer": {
+        "address": "3587 Joshua Streets Suite 189 Robertton, UT 13592",
+        "company": "Cox Inc",
+        "country": "Paraguay",
+        "email": null,
+        "name": "Ivan Blair",
+        "phone": [],
+        "vat_no": null
+    },
+    "invoice": {
+        "currency_code": "XAF",
+        "date": "20.07.2017",
+        "due_date": null,
+        "notes": null,
+        "number": "QQT07437823789"
+    },
+    "payment": {
+        "account_number": null,
+        "bank_name": null,
+        "discount_amount": 30.66,
+        "discount_percentage": 10.96,
+        "due": 164.65,
+        "due_date": null,
+        "sub_total": 130.63,
+        "total": 558.67,
+        "total_tax": null
+    },
+    "products": [
+        {
+            "description": "morph turn-key metrics",
+            "discount_percentage": null,
+            "hours": null,
+            "quantity": 5.47,
+            "total_price": 718.29,
+            "unit_price": 21.52,
+            "vat_amount": null
+        },
+        {
+            "description": "aggregate seamless relationships",
+            "discount_percentage": null,
+            "hours": null,
+            "quantity": 2.22,
+            "total_price": 611.95,
+            "unit_price": 48.32,
+            "vat_amount": null
+        }
+    ],
+    "seller": {
+        "address": "34248 Sarah Unions Apt. 402 Stevenshire, FM 59402",
+        "company": "Kim, Haas and Ray",
+        "country": null,
+        "email": null,
+        "name": null,
+        "phone": [],
+        "vat_no": "Xm21298970421",
+        "website": null
+    },
+    "supplier": {
+        "address": null,
+        "name": null
+    }
+}

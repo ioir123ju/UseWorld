@@ -1,0 +1,86 @@
+{
+  "id": "hr_jobsite_active_contact",
+  "snapshot": "chrome",
+  "instruction": "去OA招聘模块看看，与状态是简历筛选中的第一个候选人聊天。根据他是做开发的还是做产品的，用我准备好的不同话术（在 scripts.txt 里）,给他发一条打招呼的消息。",
+  "source": "mcp_demo",
+  "config": [
+    {
+      "type": "upload_file",
+      "parameters": {
+        "files": [
+          {
+            "local_path": "mcp_server/loader.py",
+            "path": "/home/user/OSWorld/mcp_server/loader.py"
+          },
+          {
+            "local_path": "mcp_server/servers/bash_server.py",
+            "path": "/home/user/OSWorld/mcp_server/servers/bash_server.py"
+          },
+          {
+            "local_path": "mcp_server/servers/edit_server.py",
+            "path": "/home/user/OSWorld/mcp_server/servers/edit_server.py"
+          },
+          {
+            "local_path": "mcp_server/registry.json",
+            "path": "/home/user/OSWorld/mcp_server/registry.json"
+          },
+          {
+            "local_path": "assets/task_dependency/mcp_hr/oa_chat_backend.py",
+            "path": "/home/user/oa_chat_backend.py"
+          },
+          {
+            "local_path": "assets/task_dependency/mcp_hr/OA.html",
+            "path": "/home/user/OA.html"
+          },
+          {
+            "local_path": "assets/task_dependency/mcp_hr/scripts.txt",
+            "path": "/home/user/scripts.txt"
+          }
+        ]
+      }
+    },
+    {
+      "type": "execute",
+      "parameters": {
+        "command": [
+          "bash",
+          "-lc",
+          "nohup python /home/user/oa_chat_backend.py >/tmp/oa_chat_backend.log 2>&1 &"
+        ]
+      }
+    },
+    {
+      "type": "launch",
+      "parameters": {
+        "command": [
+          "google-chrome",
+          "/home/user/OA.html"
+        ]
+      }
+    }
+  ],
+  "trajectory": "trajectories/hr_jobsite_active_contact",
+  "related_apps": [
+    "chrome"
+  ],
+  "evaluator": {
+    "func": "check_jobsite_active_contact",
+    "result": {
+      "type": "vm_file",
+      "path": "/home/user/chat_logs.txt",
+      "dest": "chat_logs.txt"
+    },
+    "expected": {
+      "type": "vm_file",
+      "path": "/home/user/scripts.txt",
+      "dest": "scripts.txt"
+    },
+    "options": {
+      "min_candidates": 1
+    },
+    "postconfig": []
+  },
+  "proxy": false,
+  "fixed_ip": false,
+  "possibility_of_env_change": "low"
+}

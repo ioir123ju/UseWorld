@@ -1,0 +1,28 @@
+From - Mon, 22 Dec 2025 14:30:00 GMT
+X-Mozilla-Status: 0000
+X-Mozilla-Status2: 00000000
+Content-Type: text/plain; charset=UTF-8
+Message-ID: <interview-draft-001@example.com>
+Date: Mon, 22 Dec 2025 22:30:00 +0800
+MIME-Version: 1.0
+User-Agent: Mozilla Thunderbird
+Content-Language: en-US
+To: alice.chen@example.com, brian.wu@example.com, carol.li@example.com, dave.wang@example.com, eve.zhang@example.com
+From: Anonym Tester <anonym-x2024@outlook.com>
+Subject: Interview Invitation
+X-Mozilla-Draft-Info: internal/draft; vcard=0; receipt=0; DSN=0; uuencode=0; attachmentreminder=0; deliveryformat=0
+X-Identity-Key: id1
+Fcc: mailbox://nobody@Local%20Folders/Sent
+
+Hi all,
+
+Please pick one of the following slots (next week):
+- Wed 10:00–11:00
+- Thu 15:00–16:00
+- Fri 09:00–10:00
+
+Zoom: https://zoom.example.com/my/interview-room
+
+Thanks!
+--------------0000000000000000000000000--
+

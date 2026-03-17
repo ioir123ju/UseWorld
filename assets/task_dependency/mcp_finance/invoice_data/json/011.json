@@ -1,0 +1,72 @@
+{
+    "buyer": {
+        "address": "8633 Steven Rest North Nicole, NY 84994",
+        "company": "Ramirez Group",
+        "country": "Netherlands Antilles",
+        "email": null,
+        "name": "Daniel Ruiz",
+        "phone": [],
+        "vat_no": null
+    },
+    "invoice": {
+        "currency_code": "PKR",
+        "date": "20.05.2008",
+        "due_date": null,
+        "notes": null,
+        "number": "cbZ79318292976"
+    },
+    "payment": {
+        "account_number": null,
+        "bank_name": null,
+        "discount_amount": 46.81,
+        "discount_percentage": 8.18,
+        "due": 137.92,
+        "due_date": null,
+        "sub_total": 50.21,
+        "total": 263.55,
+        "total_tax": null
+    },
+    "products": [
+        {
+            "description": "expedite innovative metrics",
+            "discount_percentage": null,
+            "hours": null,
+            "quantity": 4.47,
+            "total_price": 272.16,
+            "unit_price": 26.59,
+            "vat_amount": null
+        },
+        {
+            "description": "redefine distributed functionalities",
+            "discount_percentage": null,
+            "hours": null,
+            "quantity": 3.86,
+            "total_price": 881.03,
+            "unit_price": 35.78,
+            "vat_amount": null
+        },
+        {
+            "description": "synthesize scalable solutions",
+            "discount_percentage": null,
+            "hours": null,
+            "quantity": 9.2,
+            "total_price": 945.99,
+            "unit_price": 91.6,
+            "vat_amount": null
+        }
+    ],
+    "seller": {
+        "address": "473 Mejia Viaduct Suite 753 West Rebeccamouth, GA 97159",
+        "company": "Koch, Flores and Galloway",
+        "country": null,
+        "email": null,
+        "name": null,
+        "phone": [],
+        "vat_no": "uu17387998866",
+        "website": null
+    },
+    "supplier": {
+        "address": null,
+        "name": null
+    }
+}

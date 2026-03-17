@@ -1,0 +1,128 @@
+
+<!DOCTYPE html>
+<html>
+<head>
+    <meta charset="UTF-8">
+    <style>
+        @page {
+            size: A4;
+            margin: 2cm;
+            @top-center {
+                content: "个人简历";
+                font-size: 16px;
+                color: #666;
+            }
+        }
+        
+        body {
+            font-family: "PingFang SC", "Microsoft YaHei", "SimSun", sans-serif;
+            font-size: 12pt;
+            line-height: 1.6;
+            color: #333;
+        }
+        
+        .header {
+            text-align: center;
+            margin-bottom: 30px;
+            padding-bottom: 15px;
+            border-bottom: 2px solid #1a237e;
+        }
+        
+        h1 {
+            color: #1a237e;
+            margin-bottom: 5px;
+        }
+        
+        .contact-info {
+            font-size: 11pt;
+            color: #666;
+        }
+        
+        .section {
+            margin-bottom: 20px;
+        }
+        
+        .section h2 {
+            color: #1a237e;
+            border-left: 4px solid #1a237e;
+            padding-left: 10px;
+            margin: 15px 0 10px 0;
+        }
+        
+        .skills span {
+            display: inline-block;
+            background: #e3f2fd;
+            padding: 3px 10px;
+            margin: 2px 5px 2px 0;
+            border-radius: 3px;
+            font-size: 10pt;
+        }
+        
+        table {
+            width: 100%;
+            border-collapse: collapse;
+            font-size: 11pt;
+        }
+        
+        th, td {
+            padding: 8px 12px;
+            border: 1px solid #ddd;
+            text-align: left;
+        }
+        
+        th {
+            background-color: #f5f5f5;
+            font-weight: bold;
+        }
+    </style>
+</head>
+<body>
+    <div class="header">
+        <h1>{{ name }}</h1>
+        <div class="contact-info">
+            应聘岗位：{{ job }} | 申请日期：{{ date }}<br>
+            电话：138****0000 | 邮箱：{{ name }}@example.com
+        </div>
+    </div>
+    
+    <div class="section">
+        <h2>专业技能</h2>
+        <div class="skills">
+            {% for skill in skills %}
+            <span>{{ skill }}</span>
+            {% endfor %}
+        </div>
+    </div>
+    
+    <div class="section">
+        <h2>工作经历</h2>
+        <table>
+            <tr>
+                <th>时间</th>
+                <th>公司</th>
+                <th>职位</th>
+                <th>工作内容</th>
+            </tr>
+            <tr>
+                <td>2020-至今</td>
+                <td>ABC科技有限公司</td>
+                <td>高级软件工程师</td>
+                <td>负责后端系统架构设计，团队管理</td>
+            </tr>
+            <tr>
+                <td>2018-2020</td>
+                <td>XYZ软件公司</td>
+                <td>软件工程师</td>
+                <td>参与产品开发，性能优化</td>
+            </tr>
+        </table>
+    </div>
+    
+    <div class="section">
+        <h2>项目经验</h2>
+        <p><strong>智能推荐系统</strong> (2021-2022)</p>
+        <p>● 使用 Python 和 TensorFlow 开发推荐算法</p>
+        <p>● 系统日处理数据量 1000万+，准确率提升 15%</p>
+    </div>
+</body>
+</html>

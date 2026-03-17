@@ -1,0 +1,63 @@
+{
+  "id": "fin_asset_labels",
+  "snapshot": "chrome",
+  "instruction": "根据 /home/user/assets.csv 里的资产信息，帮我批量生成对应的二维码。然后把这些二维码和资产名称填到我们的 Word 标签模板/home/user/label_template.docx里，一页排 10 个，排好版后存放在/home/user/asset_labels.docx。",
+  "source": "mcp_demo",
+  "config": [
+    {
+      "type": "upload_file",
+      "parameters": {
+        "files": [
+          {
+            "local_path": "mcp_server/loader.py",
+            "path": "/home/user/OSWorld/mcp_server/loader.py"
+          },
+          {
+            "local_path": "mcp_server/servers/bash_server.py",
+            "path": "/home/user/OSWorld/mcp_server/servers/bash_server.py"
+          },
+          {
+            "local_path": "mcp_server/servers/edit_server.py",
+            "path": "/home/user/OSWorld/mcp_server/servers/edit_server.py"
+          },
+          {
+            "local_path": "mcp_server/registry.json",
+            "path": "/home/user/OSWorld/mcp_server/registry.json"
+          },
+          {
+            "local_path": "assets/task_dependency/mcp_finance/assets.csv",
+            "path": "/home/user/assets.csv"
+          },
+          {
+            "local_path": "assets/task_dependency/mcp_finance/label_template.docx",
+            "path": "/home/user/label_template.docx"
+          }
+        ]
+      }
+    }
+  ],
+  "trajectory": "trajectories/fin_asset_labels",
+  "related_apps": [
+    "chrome"
+  ],
+  "evaluator": {
+    "func": "check_finance_asset_labels",
+    "result": {
+      "type": "vm_file",
+      "path": "/home/user/asset_labels.docx",
+      "dest": "asset_labels.docx"
+    },
+    "expected": [
+      {
+        "type": "vm_file",
+        "path": "/home/user/assets.csv",
+        "dest": "assets.csv"
+      }
+    ],
+    "options": {},
+    "postconfig": []
+  },
+  "proxy": false,
+  "fixed_ip": false,
+  "possibility_of_env_change": "low"
+}

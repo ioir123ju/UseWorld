@@ -1,0 +1,113 @@
+{
+  "id": "annual_data_merge",
+  "snapshot": "chrome",
+  "instruction": "提取/home/user/OSWorld/data/下12个月的CSV文件内容，去除空行和表头，按日期排序，合并后保存到表头为date,value的/home/user/OSWorld/annual_data.csv中。",
+  "source": "mcp_demo",
+  "config": [
+    {
+      "type": "upload_file",
+      "parameters": {
+        "files": [
+          {
+            "local_path": "mcp_server/loader.py",
+            "path": "/home/user/OSWorld/mcp_server/loader.py"
+          },
+          {
+            "local_path": "mcp_server/servers/bash_server.py",
+            "path": "/home/user/OSWorld/mcp_server/servers/bash_server.py"
+          },
+          {
+            "local_path": "mcp_server/servers/edit_server.py",
+            "path": "/home/user/OSWorld/mcp_server/servers/edit_server.py"
+          },
+          {
+            "local_path": "mcp_server/registry.json",
+            "path": "/home/user/OSWorld/mcp_server/registry.json"
+          },
+          {
+            "local_path": "assets/task_dependency/mcp_data/annual_data_merge_2023_01.csv",
+            "path": "/home/user/OSWorld/data/2023_01.csv"
+          },
+          {
+            "local_path": "assets/task_dependency/mcp_data/annual_data_merge_2023_02.csv",
+            "path": "/home/user/OSWorld/data/2023_02.csv"
+          },
+          {
+            "local_path": "assets/task_dependency/mcp_data/annual_data_merge_2023_03.csv",
+            "path": "/home/user/OSWorld/data/2023_03.csv"
+          },
+          {
+            "local_path": "assets/task_dependency/mcp_data/annual_data_merge_2023_04.csv",
+            "path": "/home/user/OSWorld/data/2023_04.csv"
+          },
+          {
+            "local_path": "assets/task_dependency/mcp_data/annual_data_merge_2023_05.csv",
+            "path": "/home/user/OSWorld/data/2023_05.csv"
+          },
+          {
+            "local_path": "assets/task_dependency/mcp_data/annual_data_merge_2023_06.csv",
+            "path": "/home/user/OSWorld/data/2023_06.csv"
+          },
+          {
+            "local_path": "assets/task_dependency/mcp_data/annual_data_merge_2023_07.csv",
+            "path": "/home/user/OSWorld/data/2023_07.csv"
+          },
+          {
+            "local_path": "assets/task_dependency/mcp_data/annual_data_merge_2023_08.csv",
+            "path": "/home/user/OSWorld/data/2023_08.csv"
+          },
+          {
+            "local_path": "assets/task_dependency/mcp_data/annual_data_merge_2023_09.csv",
+            "path": "/home/user/OSWorld/data/2023_09.csv"
+          },
+          {
+            "local_path": "assets/task_dependency/mcp_data/annual_data_merge_2023_10.csv",
+            "path": "/home/user/OSWorld/data/2023_10.csv"
+          },
+          {
+            "local_path": "assets/task_dependency/mcp_data/annual_data_merge_2023_11.csv",
+            "path": "/home/user/OSWorld/data/2023_11.csv"
+          },
+          {
+            "local_path": "assets/task_dependency/mcp_data/annual_data_merge_2023_12.csv",
+            "path": "/home/user/OSWorld/data/2023_12.csv"
+          }
+        ]
+      }
+    }
+  ],
+  "trajectory": "trajectories/annual_data_merge",
+  "related_apps": [
+    "chrome"
+  ],
+  "evaluator": {
+    "func": "check_merged_csv",
+    "result": {
+      "type": "vm_file",
+      "path": "/home/user/OSWorld/annual_data.csv",
+      "dest": "annual_data.csv"
+    },
+    "expected": [],
+    "options": {
+      "sources": [
+        "assets/task_dependency/mcp_data/annual_data_merge_2023_01.csv",
+        "assets/task_dependency/mcp_data/annual_data_merge_2023_02.csv",
+        "assets/task_dependency/mcp_data/annual_data_merge_2023_03.csv",
+        "assets/task_dependency/mcp_data/annual_data_merge_2023_04.csv",
+        "assets/task_dependency/mcp_data/annual_data_merge_2023_05.csv",
+        "assets/task_dependency/mcp_data/annual_data_merge_2023_06.csv",
+        "assets/task_dependency/mcp_data/annual_data_merge_2023_07.csv",
+        "assets/task_dependency/mcp_data/annual_data_merge_2023_08.csv",
+        "assets/task_dependency/mcp_data/annual_data_merge_2023_09.csv",
+        "assets/task_dependency/mcp_data/annual_data_merge_2023_10.csv",
+        "assets/task_dependency/mcp_data/annual_data_merge_2023_11.csv",
+        "assets/task_dependency/mcp_data/annual_data_merge_2023_12.csv"
+      ],
+      "sort_by": "date"
+    },
+    "postconfig": []
+  },
+  "proxy": false,
+  "fixed_ip": false,
+  "possibility_of_env_change": "low"
+}

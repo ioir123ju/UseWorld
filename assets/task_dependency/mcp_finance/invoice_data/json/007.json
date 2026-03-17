@@ -1,0 +1,54 @@
+{
+    "buyer": {
+        "address": "6135 Joseph Summit Apt. 840 Schroederport, VI 02368",
+        "company": "Adams, Burnett and Wilson",
+        "country": "Jamaica",
+        "email": null,
+        "name": "Heather Fitzgerald",
+        "phone": [],
+        "vat_no": null
+    },
+    "invoice": {
+        "currency_code": "LRD",
+        "date": "14.03.2002",
+        "due_date": null,
+        "notes": null,
+        "number": "KmH28107098721"
+    },
+    "payment": {
+        "account_number": null,
+        "bank_name": null,
+        "discount_amount": 48.14,
+        "discount_percentage": 9.5,
+        "due": 92.64,
+        "due_date": null,
+        "sub_total": 186.29,
+        "total": 892.4,
+        "total_tax": null
+    },
+    "products": [
+        {
+            "description": "enhance best-of-breed deliverables",
+            "discount_percentage": null,
+            "hours": null,
+            "quantity": 5.42,
+            "total_price": 610.66,
+            "unit_price": 41.27,
+            "vat_amount": null
+        }
+    ],
+    "seller": {
+        "address": "2036 Barrera Landing Suite 104 Port Kathrynbury, SD 53480",
+        "company": "Anderson, Herrera and Jackson",
+        "country": null,
+        "email": null,
+        "name": null,
+        "phone": [],
+        "vat_no": "WJ15524629494",
+        "website": null
+    },
+    "supplier": {
+        "address": null,
+        "name": null
+    }
+}

@@ -1,0 +1,63 @@
+{
+    "buyer": {
+        "address": "0028 Mcneil Parks Apt. 603 Ashleyfort, PW 44979",
+        "company": "Anderson-Valentine",
+        "country": "Portugal",
+        "email": null,
+        "name": "Jeffrey Haas",
+        "phone": [],
+        "vat_no": null
+    },
+    "invoice": {
+        "currency_code": "MVR",
+        "date": "19.04.1997",
+        "due_date": null,
+        "notes": null,
+        "number": "mxl01997053689"
+    },
+    "payment": {
+        "account_number": null,
+        "bank_name": null,
+        "discount_amount": 45.0,
+        "discount_percentage": 14.98,
+        "due": 185.8,
+        "due_date": null,
+        "sub_total": 131.8,
+        "total": 482.84,
+        "total_tax": null
+    },
+    "products": [
+        {
+            "description": "reinvent best-of-breed systems",
+            "discount_percentage": null,
+            "hours": null,
+            "quantity": 5.24,
+            "total_price": 343.54,
+            "unit_price": 33.16,
+            "vat_amount": null
+        },
+        {
+            "description": "extend B2C applications",
+            "discount_percentage": null,
+            "hours": null,
+            "quantity": 1.36,
+            "total_price": 255.92,
+            "unit_price": 24.3,
+            "vat_amount": null
+        }
+    ],
+    "seller": {
+        "address": "81759 Harold Brook Lawrencetown, SD 55255",
+        "company": "Johnson, Serrano and Smith",
+        "country": null,
+        "email": null,
+        "name": null,
+        "phone": [],
+        "vat_no": "uh09731541514",
+        "website": null
+    },
+    "supplier": {
+        "address": null,
+        "name": null
+    }
+}

@@ -1,0 +1,71 @@
+{
+  "id": "fin_bank_reconcile",
+  "snapshot": "chrome",
+  "instruction": "我们ERP系统导出的付款记录/home/user/erp_payments.xlsx和银行流水/home/user/bank_statement.pdf对不上。把那些金额对不上的记录找出来，在付款记录的表格里用红色标记对不上的金额，放在/home/user/erp_payments_diff.xlsx，我好去查。",
+  "source": "mcp_demo",
+  "config": [
+    {
+      "type": "upload_file",
+      "parameters": {
+        "files": [
+          {
+            "local_path": "mcp_server/loader.py",
+            "path": "/home/user/OSWorld/mcp_server/loader.py"
+          },
+          {
+            "local_path": "mcp_server/servers/bash_server.py",
+            "path": "/home/user/OSWorld/mcp_server/servers/bash_server.py"
+          },
+          {
+            "local_path": "mcp_server/servers/edit_server.py",
+            "path": "/home/user/OSWorld/mcp_server/servers/edit_server.py"
+          },
+          {
+            "local_path": "mcp_server/registry.json",
+            "path": "/home/user/OSWorld/mcp_server/registry.json"
+          },
+          {
+            "local_path": "assets/task_dependency/mcp_finance/erp_payments.xlsx",
+            "path": "/home/user/erp_payments.xlsx"
+          },
+          {
+            "local_path": "assets/task_dependency/mcp_finance/bank_statement.pdf",
+            "path": "/home/user/bank_statement.pdf"
+          },
+          {
+            "local_path": "assets/task_dependency/mcp_finance/erp_payments_diff_gold.xlsx",
+            "path": "/home/user/erp_payments_diff_gold.xlsx"
+          }
+        ]
+      }
+    }
+  ],
+  "trajectory": "trajectories/fin_bank_reconcile",
+  "related_apps": [
+    "chrome"
+  ],
+  "evaluator": {
+    "func": "check_excel_highlight_diff",
+    "result": {
+      "type": "vm_file",
+      "path": "/home/user/erp_payments_diff.xlsx",
+      "dest": "erp_payments_diff.xlsx"
+    },
+    "expected": [
+      {
+        "type": "vm_file",
+        "path": "/home/user/erp_payments_diff_gold.xlsx",
+        "dest": "erp_payments_diff_gold.xlsx"
+      }
+    ],
+    "options": {
+      "key_column": "payment_id",
+      "compare_columns": ["amount"],
+      "highlight_column": "amount"
+    },
+    "postconfig": []
+  },
+  "proxy": false,
+  "fixed_ip": false,
+  "possibility_of_env_change": "low"
+}

@@ -1,0 +1,99 @@
+{
+    "buyer": {
+        "address": "53630 Edwin Hills Kruegerhaven, DC 85494",
+        "company": "Thompson-Pacheco",
+        "country": "Jordan",
+        "email": null,
+        "name": "Maurice Munoz",
+        "phone": [],
+        "vat_no": null
+    },
+    "invoice": {
+        "currency_code": "TTD",
+        "date": "24.10.2016",
+        "due_date": null,
+        "notes": null,
+        "number": "WxQ36747884781"
+    },
+    "payment": {
+        "account_number": null,
+        "bank_name": null,
+        "discount_amount": 31.43,
+        "discount_percentage": 7.85,
+        "due": 91.13,
+        "due_date": null,
+        "sub_total": 103.77,
+        "total": 295.34,
+        "total_tax": null
+    },
+    "products": [
+        {
+            "description": "drive value-added partnerships",
+            "discount_percentage": null,
+            "hours": null,
+            "quantity": 6.73,
+            "total_price": 540.89,
+            "unit_price": 15.35,
+            "vat_amount": null
+        },
+        {
+            "description": "iterate strategic eyeballs",
+            "discount_percentage": null,
+            "hours": null,
+            "quantity": 1.57,
+            "total_price": 958.54,
+            "unit_price": 63.48,
+            "vat_amount": null
+        },
+        {
+            "description": "enhance open-source bandwidth",
+            "discount_percentage": null,
+            "hours": null,
+            "quantity": 4.98,
+            "total_price": 392.7,
+            "unit_price": 13.82,
+            "vat_amount": null
+        },
+        {
+            "description": "integrate plug-and-play solutions",
+            "discount_percentage": null,
+            "hours": null,
+            "quantity": 6.22,
+            "total_price": 858.65,
+            "unit_price": 19.51,
+            "vat_amount": null
+        },
+        {
+            "description": "integrate 24/365 interfaces",
+            "discount_percentage": null,
+            "hours": null,
+            "quantity": 2.46,
+            "total_price": 248.02,
+            "unit_price": 39.15,
+            "vat_amount": null
+        },
+        {
+            "description": "grow 24/365 e-tailers",
+            "discount_percentage": null,
+            "hours": null,
+            "quantity": 6.91,
+            "total_price": 772.88,
+            "unit_price": 90.4,
+            "vat_amount": null
+        }
+    ],
+    "seller": {
+        "address": "2601 Dana Locks North Robertport, UT 82269",
+        "company": "Johnson, Aguilar and Smith",
+        "country": null,
+        "email": null,
+        "name": null,
+        "phone": [],
+        "vat_no": "El25447652679",
+        "website": null
+    },
+    "supplier": {
+        "address": null,
+        "name": null
+    }
+}

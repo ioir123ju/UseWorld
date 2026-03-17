@@ -1,0 +1,81 @@
+{
+    "buyer": {
+        "address": "PSC 3848, Box 9365 APO AA 24091",
+        "company": "Avila-Suarez",
+        "country": "Nicaragua",
+        "email": null,
+        "name": "Jackie Cervantes",
+        "phone": [],
+        "vat_no": null
+    },
+    "invoice": {
+        "currency_code": "MRO",
+        "date": "05.03.2012",
+        "due_date": null,
+        "notes": null,
+        "number": "cYN90852274629"
+    },
+    "payment": {
+        "account_number": null,
+        "bank_name": null,
+        "discount_amount": 37.58,
+        "discount_percentage": 14.86,
+        "due": 135.01,
+        "due_date": null,
+        "sub_total": 141.74,
+        "total": 716.63,
+        "total_tax": null
+    },
+    "products": [
+        {
+            "description": "deploy scalable communities",
+            "discount_percentage": null,
+            "hours": null,
+            "quantity": 1.06,
+            "total_price": 308.77,
+            "unit_price": 43.39,
+            "vat_amount": null
+        },
+        {
+            "description": "brand mission-critical e-tailers",
+            "discount_percentage": null,
+            "hours": null,
+            "quantity": 6.6,
+            "total_price": 757.2,
+            "unit_price": 24.99,
+            "vat_amount": null
+        },
+        {
+            "description": "brand cutting-edge initiatives",
+            "discount_percentage": null,
+            "hours": null,
+            "quantity": 7.16,
+            "total_price": 35.32,
+            "unit_price": 10.26,
+            "vat_amount": null
+        },
+        {
+            "description": "monetize B2C markets",
+            "discount_percentage": null,
+            "hours": null,
+            "quantity": 6.63,
+            "total_price": 344.31,
+            "unit_price": 70.71,
+            "vat_amount": null
+        }
+    ],
+    "seller": {
+        "address": "8053 Jason Forge Suite 155 New Aliciaburgh, OK 58102",
+        "company": "Richardson-Howard",
+        "country": null,
+        "email": null,
+        "name": null,
+        "phone": [],
+        "vat_no": "QW45712515620",
+        "website": null
+    },
+    "supplier": {
+        "address": null,
+        "name": null
+    }
+}

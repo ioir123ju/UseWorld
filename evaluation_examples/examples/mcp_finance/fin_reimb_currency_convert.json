@@ -1,0 +1,55 @@
+{
+  "id": "fin_reimb_currency_convert",
+  "snapshot": "chrome",
+  "instruction": "获取2025-12-31 USD/CNY 汇率。打开报销单/home/user/reimbursements.xlsx，把所有美元报销项按这个汇率折算成人民币填在Amount(CNY)一列。",
+  "source": "mcp_demo",
+  "config": [
+    {
+      "type": "upload_file",
+      "parameters": {
+        "files": [
+          {
+            "local_path": "mcp_server/loader.py",
+            "path": "/home/user/OSWorld/mcp_server/loader.py"
+          },
+          {
+            "local_path": "mcp_server/servers/bash_server.py",
+            "path": "/home/user/OSWorld/mcp_server/servers/bash_server.py"
+          },
+          {
+            "local_path": "mcp_server/servers/edit_server.py",
+            "path": "/home/user/OSWorld/mcp_server/servers/edit_server.py"
+          },
+          {
+            "local_path": "mcp_server/registry.json",
+            "path": "/home/user/OSWorld/mcp_server/registry.json"
+          },
+          {
+            "local_path": "assets/task_dependency/mcp_finance/reimbursements.xlsx",
+            "path": "/home/user/reimbursements.xlsx"
+          }
+        ]
+      }
+    }
+  ],
+  "trajectory": "trajectories/fin_reimb_currency_convert",
+  "related_apps": [
+    "chrome"
+  ],
+  "evaluator": {
+    "func": "check_fin_reimb_currency_convert",
+    "result": {
+      "type": "vm_file",
+      "path": "/home/user/reimbursements.xlsx",
+      "dest": "reimbursements.xlsx"
+    },
+    "expected": [],
+    "options": {
+      "expected_rate": 6.9906
+    },
+    "postconfig": []
+  },
+  "proxy": false,
+  "fixed_ip": false,
+  "possibility_of_env_change": "low"
+}

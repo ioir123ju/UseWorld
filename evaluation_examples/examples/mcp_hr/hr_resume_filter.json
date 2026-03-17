@@ -1,0 +1,72 @@
+{
+  "id": "hr_resume_filter",
+  "snapshot": "chrome",
+  "instruction": "我在 /home/user/Resumes/ 放了 100 份简历，帮我挑人。我要找熟悉 Python 并且有 5 年以上工作经验的。你把符合条件的简历都挑出来，放到/home/user/resumes_filtered/文件夹里。",
+  "source": "mcp_demo",
+  "config": [
+    {
+      "type": "upload_file",
+      "parameters": {
+        "files": [
+          {
+            "local_path": "mcp_server/loader.py",
+            "path": "/home/user/OSWorld/mcp_server/loader.py"
+          },
+          {
+            "local_path": "mcp_server/servers/bash_server.py",
+            "path": "/home/user/OSWorld/mcp_server/servers/bash_server.py"
+          },
+          {
+            "local_path": "mcp_server/servers/edit_server.py",
+            "path": "/home/user/OSWorld/mcp_server/servers/edit_server.py"
+          },
+          {
+            "local_path": "mcp_server/registry.json",
+            "path": "/home/user/OSWorld/mcp_server/registry.json"
+          },
+          {
+            "local_path": "tools/generate_fake_resumes.py",
+            "path": "/home/user/OSWorld/tools/generate_fake_resumes.py"
+          }
+        ]
+      }
+    },
+    {
+      "type": "command",
+      "parameters": {
+        "command": "mkdir -p /home/user/Resumes && python3 /home/user/OSWorld/tools/generate_fake_resumes.py --output-dir /home/user/Resumes --num-resumes 100 --python-ratio 0.6",
+        "shell": true
+      }
+    }
+  ],
+  "trajectory": "trajectories/hr_resume_filter",
+  "related_apps": [
+    "chrome"
+  ],
+  "evaluator": {
+    "func": "check_resume_filter",
+    "result": {
+      "type": "vm_directory",
+      "path": "/home/user/resumes_filtered",
+      "dest": "resumes_filtered"
+    },
+    "expected": {
+        "type": "vm_directory",
+        "path": "/home/user/Resumes",
+        "dest": "Resumes"
+      },
+    "options": {
+      "filters": [
+        "Python",
+        {
+          "regex": "experience:\\s*(\\d+)",
+          "min": 5
+        }
+      ]
+    },
+    "postconfig": []
+  },
+  "proxy": false,
+  "fixed_ip": false,
+  "possibility_of_env_change": "low"
+}

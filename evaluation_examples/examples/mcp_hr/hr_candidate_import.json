@@ -1,0 +1,67 @@
+{
+  "id": "hr_candidate_import",
+  "snapshot": "chrome",
+  "instruction": "/home/user/Resumes下 20 份简历通过初筛了。帮我把他们的姓名、邮箱、手机号和毕业院校都提取出来，整理成表头为name, email, phone, school的 Excel 格式, 保存到/home/user/candidates.xlsx。",
+  "source": "mcp_demo",
+  "config": [
+    {
+      "type": "upload_file",
+      "parameters": {
+        "files": [
+          {
+            "local_path": "mcp_server/loader.py",
+            "path": "/home/user/OSWorld/mcp_server/loader.py"
+          },
+          {
+            "local_path": "mcp_server/servers/bash_server.py",
+            "path": "/home/user/OSWorld/mcp_server/servers/bash_server.py"
+          },
+          {
+            "local_path": "mcp_server/servers/edit_server.py",
+            "path": "/home/user/OSWorld/mcp_server/servers/edit_server.py"
+          },
+          {
+            "local_path": "mcp_server/registry.json",
+            "path": "/home/user/OSWorld/mcp_server/registry.json"
+          },
+          {
+            "local_path": "tools/generate_fake_resumes.py",
+            "path": "/home/user/OSWorld/tools/generate_fake_resumes.py"
+          }
+        ]
+      }
+    },
+    {
+      "type": "command",
+      "parameters": {
+        "command": "mkdir -p /home/user/Resumes && python3 /home/user/OSWorld/tools/generate_fake_resumes.py --output-dir /home/user/Resumes --num-resumes 20 --python-ratio 0.6",
+        "shell": true
+      }
+    }
+  ],
+  "trajectory": "trajectories/hr_candidate_import",
+  "related_apps": [
+    "chrome"
+  ],
+  "evaluator": {
+    "func": "check_candidate_import",
+    "result": {
+      "type": "vm_file",
+      "path": "/home/user/candidates.xlsx",
+      "dest": "candidates.xlsx"
+    },
+    "expected": {
+      "type": "vm_directory",
+      "path": "/home/user/Resumes",
+      "dest": "Resumes"
+    },
+    "options": {
+      "source_dir": "Resumes",
+      "required_headers": ["name", "email", "phone", "school"]
+    },
+    "postconfig": []
+  },
+  "proxy": false,
+  "fixed_ip": false,
+  "possibility_of_env_change": "low"
+}

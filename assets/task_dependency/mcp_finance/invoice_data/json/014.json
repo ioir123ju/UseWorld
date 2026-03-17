@@ -1,0 +1,108 @@
+{
+    "buyer": {
+        "address": "4378 Brady Ford Apt. 341 New Courtneybury, IA 75146",
+        "company": "Clarke, Rivera and Cook",
+        "country": "Singapore",
+        "email": null,
+        "name": "Juan Davidson PhD",
+        "phone": [],
+        "vat_no": null
+    },
+    "invoice": {
+        "currency_code": "PGK",
+        "date": "24.07.2012",
+        "due_date": null,
+        "notes": null,
+        "number": "SDt41019450285"
+    },
+    "payment": {
+        "account_number": null,
+        "bank_name": null,
+        "discount_amount": 24.51,
+        "discount_percentage": 8.06,
+        "due": 188.15,
+        "due_date": null,
+        "sub_total": 114.95,
+        "total": 968.12,
+        "total_tax": null
+    },
+    "products": [
+        {
+            "description": "matrix e-business markets",
+            "discount_percentage": null,
+            "hours": null,
+            "quantity": 5.0,
+            "total_price": 917.95,
+            "unit_price": 75.58,
+            "vat_amount": null
+        },
+        {
+            "description": "exploit innovative initiatives",
+            "discount_percentage": null,
+            "hours": null,
+            "quantity": 3.52,
+            "total_price": 345.78,
+            "unit_price": 46.33,
+            "vat_amount": null
+        },
+        {
+            "description": "morph front-end interfaces",
+            "discount_percentage": null,
+            "hours": null,
+            "quantity": 5.68,
+            "total_price": 259.93,
+            "unit_price": 87.79,
+            "vat_amount": null
+        },
+        {
+            "description": "redefine viral metrics",
+            "discount_percentage": null,
+            "hours": null,
+            "quantity": 3.59,
+            "total_price": 617.23,
+            "unit_price": 51.14,
+            "vat_amount": null
+        },
+        {
+            "description": "enhance integrated content",
+            "discount_percentage": null,
+            "hours": null,
+            "quantity": 9.14,
+            "total_price": 317.19,
+            "unit_price": 47.98,
+            "vat_amount": null
+        },
+        {
+            "description": "grow efficient schemas",
+            "discount_percentage": null,
+            "hours": null,
+            "quantity": 8.02,
+            "total_price": 91.78,
+            "unit_price": 77.97,
+            "vat_amount": null
+        },
+        {
+            "description": "leverage bricks-and-clicks metrics",
+            "discount_percentage": null,
+            "hours": null,
+            "quantity": 3.83,
+            "total_price": 394.36,
+            "unit_price": 15.36,
+            "vat_amount": null
+        }
+    ],
+    "seller": {
+        "address": "019 Taylor Flat Suite 968 East Michelle, MN 27965",
+        "company": "Hanson-Cole",
+        "country": null,
+        "email": null,
+        "name": null,
+        "phone": [],
+        "vat_no": "iQ06193224612",
+        "website": null
+    },
+    "supplier": {
+        "address": null,
+        "name": null
+    }
+}

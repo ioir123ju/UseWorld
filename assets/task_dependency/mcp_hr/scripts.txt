@@ -1,0 +1,53 @@
+# OA System Recruitment Module - Greeting Scripts
+
+**Company:** example  
+**Recruiter:** Manager Zhang  
+
+---
+
+## Greeting Scripts for Development Positions
+
+**Script 1:**  
+Hello! I'm Manager Zhang, a recruiter at example. I see your professional background and think you would be a great fit for our technical team. We are looking for passionate developers to work with us.
+
+**Script 2:**  
+Hello! I'm Manager Zhang from HR at example. I noticed your experience in the technical field - our team has a great atmosphere with plenty of room for growth. Would you be interested in learning about our opportunities?
+
+**Script 3:**  
+Hello! I'm Manager Zhang, the recruitment lead at example. We're assembling a technical team focused on solving technical challenges. Based on your experience, I think you could be a good fit.
+
+**Script 4:**  
+Hello! I'm Manager Zhang from HR at example. Our company offers a good learning environment with experienced colleagues. I'd like to chat about your career expectations.
+
+**Script 5:**  
+Hello! I'm Manager Zhang, a recruiter at example. Our projects need developers like you who bring creative ideas. Are you interested in technical work?
+
+---
+
+## Greeting Scripts for Product Positions
+
+**Script 1:**  
+Hello! I'm Manager Zhang, a recruiter at example. I see you have experience in product-related roles. We're looking for talent passionate about product development.
+
+**Script 2:**  
+Hello! I'm Manager Zhang, the product lead at example. I noticed your insights in product thinking - we're building a strong product team. Would you be available for a chat?
+
+**Script 3:**  
+Hello! I'm Manager Zhang from HR at example. We value product user experience, and seeing your focus in this area makes me think you'd be a great fit. Would you like to learn about our product positions?
+
+**Script 4:**  
+Hello! I'm Manager Zhang, the recruitment lead at example. We believe good products create value and are looking for product talent. Would this be of interest to you?
+
+**Script 5:**  
+Hello! I'm Manager Zhang, the product team lead at example. We're exploring product innovation and need partners like you to join us. I'd like to hear your thoughts.
+
+---
+
+## Usage Instructions
+
+1. **Company name is fixed as:** example
+2. **Development positions:** Job titles containing "engineering," "development," "testing," "algorithm," or "architecture"
+3. **Product positions:** Job titles containing "product," "design," "operations," "planning," or "growth"
+4. **Random script selection:** Select 1 script randomly from the 5 corresponding scripts for each position type
+
+---

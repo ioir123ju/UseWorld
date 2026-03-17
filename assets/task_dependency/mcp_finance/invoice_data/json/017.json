@@ -1,0 +1,72 @@
+{
+    "buyer": {
+        "address": "8508 Kristen Grove East Courtneyton, NC 77549",
+        "company": "Benitez-Perry",
+        "country": "Saint Pierre and Miquelon",
+        "email": null,
+        "name": "Thomas Peterson",
+        "phone": [],
+        "vat_no": null
+    },
+    "invoice": {
+        "currency_code": "KES",
+        "date": "22.12.2002",
+        "due_date": null,
+        "notes": null,
+        "number": "ocr10797234628"
+    },
+    "payment": {
+        "account_number": null,
+        "bank_name": null,
+        "discount_amount": 36.84,
+        "discount_percentage": 14.62,
+        "due": 126.14,
+        "due_date": null,
+        "sub_total": 27.61,
+        "total": 697.4,
+        "total_tax": null
+    },
+    "products": [
+        {
+            "description": "optimize distributed bandwidth",
+            "discount_percentage": null,
+            "hours": null,
+            "quantity": 9.5,
+            "total_price": 343.59,
+            "unit_price": 56.87,
+            "vat_amount": null
+        },
+        {
+            "description": "utilize B2B networks",
+            "discount_percentage": null,
+            "hours": null,
+            "quantity": 6.55,
+            "total_price": 781.49,
+            "unit_price": 59.87,
+            "vat_amount": null
+        },
+        {
+            "description": "unleash one-to-one models",
+            "discount_percentage": null,
+            "hours": null,
+            "quantity": 8.84,
+            "total_price": 234.61,
+            "unit_price": 21.53,
+            "vat_amount": null
+        }
+    ],
+    "seller": {
+        "address": "87879 Paige Locks Suite 439 West Adrianbury, LA 86720",
+        "company": "Blair and Sons",
+        "country": null,
+        "email": null,
+        "name": null,
+        "phone": [],
+        "vat_no": "hS84881642272",
+        "website": null
+    },
+    "supplier": {
+        "address": null,
+        "name": null
+    }
+}

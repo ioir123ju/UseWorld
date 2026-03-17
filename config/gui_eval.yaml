@@ -1,0 +1,24 @@
+task_meta_path: evaluation_examples/test_mcp_demo.json
+task_config_base_dir: evaluation_examples
+domains:
+  - all
+result_dir: results
+provider_name: docker
+region: us-east-1
+path_to_vm:
+snapshot_name:
+headless: false
+action_space: pyautogui
+observation_type: screenshot
+max_steps: 50
+sleep_after_execution: 0.0
+client_password: osworld-public-evaluation
+screen_width: 1920
+screen_height: 1080
+agent_profile: qwen3vl
+agent_server_url: https://your-private-agi-endpoint
+max_trajectory_length: 100
+log_level: INFO
+worker_count: 2
+enable_mcp_tools: true
+

@@ -1,0 +1,63 @@
+{
+  "id": "csv_encoding_fix",
+  "snapshot": "chrome",
+  "instruction": "/home/user/OSWorld/dirty.csv有编码问题，帮我修复，存入/home/user/OSWorld/cleaned_data.csv。",
+  "source": "mcp_demo",
+  "config": [
+    {
+      "type": "upload_file",
+      "parameters": {
+        "files": [
+          {
+            "local_path": "mcp_server/loader.py",
+            "path": "/home/user/OSWorld/mcp_server/loader.py"
+          },
+          {
+            "local_path": "mcp_server/servers/bash_server.py",
+            "path": "/home/user/OSWorld/mcp_server/servers/bash_server.py"
+          },
+          {
+            "local_path": "mcp_server/servers/edit_server.py",
+            "path": "/home/user/OSWorld/mcp_server/servers/edit_server.py"
+          },
+          {
+            "local_path": "mcp_server/registry.json",
+            "path": "/home/user/OSWorld/mcp_server/registry.json"
+          },
+          {
+            "local_path": "assets/task_dependency/mcp_data/csv_encoding_fix_dirty.csv",
+            "path": "/home/user/OSWorld/dirty.csv"
+          },
+          {
+            "local_path": "assets/task_dependency/mcp_data/csv_encoding_fix_cleaned_data.csv",
+            "path": "/home/user/OSWorld/csv_encoding_fix_cleaned_data.csv"
+          }
+        ]
+      }
+    }
+  ],
+  "trajectory": "trajectories/csv_encoding_fix",
+  "related_apps": [
+    "chrome"
+  ],
+  "evaluator": {
+    "func": "compare_csv",
+    "result": {
+      "type": "vm_file",
+      "path": "/home/user/OSWorld/cleaned_data.csv",
+      "dest": "cleaned_data.csv"
+    },
+    "expected": {
+      "type": "vm_file",
+      "path": "/home/user/OSWorld/csv_encoding_fix_cleaned_data.csv",
+      "dest": "csv_encoding_fix_cleaned_data.csv"
+    },
+    "options": {
+      "strip_trailing_blank": true
+    },
+    "postconfig": []
+  },
+  "proxy": false,
+  "fixed_ip": false,
+  "possibility_of_env_change": "low"
+}

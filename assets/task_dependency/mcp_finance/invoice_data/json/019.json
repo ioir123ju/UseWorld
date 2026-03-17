@@ -1,0 +1,99 @@
+{
+    "buyer": {
+        "address": "658 Andrew Roads Johnsonside, SC 64360",
+        "company": "Murphy, Galvan and Murphy",
+        "country": "Guatemala",
+        "email": null,
+        "name": "Donald Miller",
+        "phone": [],
+        "vat_no": null
+    },
+    "invoice": {
+        "currency_code": "KRW",
+        "date": "25.05.2006",
+        "due_date": null,
+        "notes": null,
+        "number": "lKT48817398757"
+    },
+    "payment": {
+        "account_number": null,
+        "bank_name": null,
+        "discount_amount": 14.37,
+        "discount_percentage": 6.12,
+        "due": 149.55,
+        "due_date": null,
+        "sub_total": 122.4,
+        "total": 657.91,
+        "total_tax": null
+    },
+    "products": [
+        {
+            "description": "innovate global e-markets",
+            "discount_percentage": null,
+            "hours": null,
+            "quantity": 6.35,
+            "total_price": 524.17,
+            "unit_price": 62.96,
+            "vat_amount": null
+        },
+        {
+            "description": "unleash open-source networks",
+            "discount_percentage": null,
+            "hours": null,
+            "quantity": 8.43,
+            "total_price": 879.71,
+            "unit_price": 63.67,
+            "vat_amount": null
+        },
+        {
+            "description": "innovate real-time deliverables",
+            "discount_percentage": null,
+            "hours": null,
+            "quantity": 3.84,
+            "total_price": 284.53,
+            "unit_price": 95.34,
+            "vat_amount": null
+        },
+        {
+            "description": "maximize clicks-and-mortar convergence",
+            "discount_percentage": null,
+            "hours": null,
+            "quantity": 3.78,
+            "total_price": 10.47,
+            "unit_price": 61.88,
+            "vat_amount": null
+        },
+        {
+            "description": "matrix interactive networks",
+            "discount_percentage": null,
+            "hours": null,
+            "quantity": 3.49,
+            "total_price": 503.56,
+            "unit_price": 29.47,
+            "vat_amount": null
+        },
+        {
+            "description": "enable customized mindshare",
+            "discount_percentage": null,
+            "hours": null,
+            "quantity": 2.16,
+            "total_price": 105.26,
+            "unit_price": 50.77,
+            "vat_amount": null
+        }
+    ],
+    "seller": {
+        "address": "645 Mccoy Spur Port Cynthiaview, VI 89640",
+        "company": "Rodgers-David",
+        "country": null,
+        "email": null,
+        "name": null,
+        "phone": [],
+        "vat_no": "Qr91303185274",
+        "website": null
+    },
+    "supplier": {
+        "address": null,
+        "name": null
+    }
+}

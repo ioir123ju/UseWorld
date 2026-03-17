@@ -1,0 +1,81 @@
+{
+    "buyer": {
+        "address": "927 Keller Falls Apt. 380 Michealburgh, MI 96896",
+        "company": "Richardson, Villa and Mcgee",
+        "country": "Cook Islands",
+        "email": null,
+        "name": "Gary Price",
+        "phone": [],
+        "vat_no": null
+    },
+    "invoice": {
+        "currency_code": "CAD",
+        "date": "26.04.1991",
+        "due_date": null,
+        "notes": null,
+        "number": "EQB93334964214"
+    },
+    "payment": {
+        "account_number": null,
+        "bank_name": null,
+        "discount_amount": 41.78,
+        "discount_percentage": 6.45,
+        "due": 21.94,
+        "due_date": null,
+        "sub_total": 164.4,
+        "total": 720.76,
+        "total_tax": null
+    },
+    "products": [
+        {
+            "description": "synergize seamless action-items",
+            "discount_percentage": null,
+            "hours": null,
+            "quantity": 4.65,
+            "total_price": 254.72,
+            "unit_price": 90.82,
+            "vat_amount": null
+        },
+        {
+            "description": "orchestrate magnetic relationships",
+            "discount_percentage": null,
+            "hours": null,
+            "quantity": 5.79,
+            "total_price": 685.55,
+            "unit_price": 69.27,
+            "vat_amount": null
+        },
+        {
+            "description": "optimize sticky interfaces",
+            "discount_percentage": null,
+            "hours": null,
+            "quantity": 5.93,
+            "total_price": 903.65,
+            "unit_price": 30.97,
+            "vat_amount": null
+        },
+        {
+            "description": "integrate intuitive models",
+            "discount_percentage": null,
+            "hours": null,
+            "quantity": 2.47,
+            "total_price": 135.88,
+            "unit_price": 16.27,
+            "vat_amount": null
+        }
+    ],
+    "seller": {
+        "address": "0943 Lee Tunnel Suite 127 Stanleyton, RI 40079",
+        "company": "Bradley, Turner and Ellis",
+        "country": null,
+        "email": null,
+        "name": null,
+        "phone": [],
+        "vat_no": "cL75675549767",
+        "website": null
+    },
+    "supplier": {
+        "address": null,
+        "name": null
+    }
+}
